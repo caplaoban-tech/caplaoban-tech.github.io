@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "CITA: прибыль 9М2026 ≈Rp1,01 трлн (−50% г/г), III кв. Rp383 млрд (+2%); дивиденд 2026 г. = 101% прибыли за 12 мес.; концентрация владения 99,16% (список HSC), правило free float 12,5% к 31.03.2027",
+    "src": "Cap Laoban",
+    "tickers": [
+      "CITA"
+    ],
+    "url": "cita/"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "1378: China Hongqiao на минимуме года (HK$17,3, −58% от пика) при алюминии SHFE −8% за месяц; оценка «Сейчас» снижена до ~HK$18,6",
+    "src": "Cap Laoban",
+    "tickers": [
+      "1378"
+    ],
+    "url": "1378/"
+  },
+  {
     "date": "2026-11-27",
     "title": "UNVR: Unilever Indonesia заключила договор о продаже активов и передаче обязательств продовольственного бизнеса компании PT McCormick Foods Indonesia за Rp20,5 трлн без НДС",
     "src": "раскрытие на idx.co.id",
@@ -66,6 +84,16 @@
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/932e44e08b_108486d2f7.pdf"
   },
   {
+    "date": "2026-11-14",
+    "title": "Прабово: «не меньше 70% выгоды от всех лицензий IUP — государству, при необходимости — контроль над акциями»; база расчёта не определена",
+    "src": "Reuters",
+    "tickers": [
+      "NCKL",
+      "CITA"
+    ],
+    "url": "https://www.thestar.com.my/news/world/2026/11/14/indonesian-president-orders-greater-share-of-mining-benefits-for-the-state"
+  },
+  {
     "date": "2026-11-11",
     "title": "TINS: TIMAH исправила реестр акционеров за май 2026 года: доля PT Mineral Industri Indonesia (Persero) осталась 65%, free float — 34,96%",
     "src": "раскрытие на idx.co.id",
@@ -127,6 +155,15 @@
       "TLKM"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/815474957c_2e390de98f.pdf"
+  },
+  {
+    "date": "2026-11-07",
+    "title": "ESDM: квоту добычи боксита на 2027 г. не режут — в отличие от никеля",
+    "src": "Kontan",
+    "tickers": [
+      "CITA"
+    ],
+    "url": "https://industri.kontan.co.id/news/kementerian-esdm-tak-memangkas-produksi-bauksit-tahun-2027-ini-pertimbangannya"
   },
   {
     "date": "2026-11-06",

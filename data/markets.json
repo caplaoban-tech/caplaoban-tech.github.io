@@ -29,11 +29,11 @@
     {
       "id": "co",
       "name": "Кобальт в MHP: % оплаты (payable)",
-      "value": 57,
+      "value": 62,
       "unit": "%",
-      "date": "2026-10-30",
-      "source": "SMM, дневной обзор MHP (к SMM рафинированному кобальту, склад Роттердам)",
-      "url": "https://news.metal.com/newscontent/104188318-smm-nickel-intermediate-product-daily-review-mhp-and-high-grade-nickel-matte-nickel-prices-declined-on-october-30",
+      "date": "2026-11-27",
+      "source": "SMM, недельный обзор полупродуктов 27.11 (к SMM рафинированному кобальту, склад Роттердам): 62% — плюс 7 п.п. за неделю (24.11 — 59%)",
+      "url": "https://news.metal.com/newscontent/Q4VFHGMQ2YQVE5ADDKBKCQ3G7VPKP7S2PUHNXPI-smm-analysis-mhp-payables-recover-as-cobalt-rebounds-sulphur-slides-further",
       "class": "В",
       "how": "SMM (metal.com) — ежедневно, заголовки бесплатно, полные данные платно. Альтернатива — Fastmarkets, Benchmark (платно).",
       "to_company": "Контракты MHP HPL/ONC с покупателями обычно на квартал: сентябрьско-октябрьские скидки ложатся на отгрузки IV кв."
@@ -41,11 +41,11 @@
     {
       "id": "mhp_ni",
       "name": "MHP: никель FOB Индонезия",
-      "value": 13044,
+      "value": 12819,
       "unit": "US$/т Ni",
-      "date": "2026-10-30",
-      "source": "SMM, дневной обзор MHP (payable никеля 81–82,5%)",
-      "url": "https://news.metal.com/newscontent/104188318-smm-nickel-intermediate-product-daily-review-mhp-and-high-grade-nickel-matte-nickel-prices-declined-on-october-30",
+      "date": "2026-11-27",
+      "source": "SMM, недельный обзор полупродуктов 27.11: −435 за неделю; payable никеля 84,5% (+1,5 п.п.)",
+      "url": "https://news.metal.com/newscontent/Q4VFHGMQ2YQVE5ADDKBKCQ3G7VPKP7S2PUHNXPI-smm-analysis-mhp-payables-recover-as-cobalt-rebounds-sulphur-slides-further",
       "class": "В",
       "how": "SMM, ежедневно. Payable по никелю 79,5–83% к индексу сульфата никеля.",
       "to_company": "Выручка HPL и ONC. Для справки: денежная себестоимость MHP у рынка ~US$14 500 (SMM), у заводов Оби ниже за счёт своей руды."
@@ -53,11 +53,11 @@
     {
       "id": "mhp_co",
       "name": "MHP: кобальт FOB Индонезия",
-      "value": 22716,
+      "value": 26294,
       "unit": "US$/т Co",
-      "date": "2026-10-30",
-      "source": "SMM, дневной обзор MHP",
-      "url": "https://news.metal.com/newscontent/104188318-smm-nickel-intermediate-product-daily-review-mhp-and-high-grade-nickel-matte-nickel-prices-declined-on-october-30",
+      "date": "2026-11-27",
+      "source": "SMM, недельный обзор полупродуктов 27.11: +6 484 за неделю (24.11 — 21 688)",
+      "url": "https://news.metal.com/newscontent/Q4VFHGMQ2YQVE5ADDKBKCQ3G7VPKP7S2PUHNXPI-smm-analysis-mhp-payables-recover-as-cobalt-rebounds-sulphur-slides-further",
       "class": "В",
       "how": "SMM, ежедневно.",
       "to_company": "~0,10–0,11 т кобальта на тонну никеля в MHP."
@@ -65,11 +65,11 @@
     {
       "id": "s",
       "name": "Сера CIF Индонезия",
-      "value": 700,
+      "value": 675,
       "unit": "US$/т",
-      "date": "2026-11-20",
-      "source": "SMM, недельный обзор 20.11: CIF Indonesia US$650–750, среднее 700 — минус 85 к 13.11 (06.11 — 785, 30.10 — 850); в середине недели сделка по US$650; SMM ждёт слабой консолидации, ниже 650 — сопротивление",
-      "url": "https://news.metal.com/newscontent/Q4XMWFOQHYUW63MZRVUJBHYF2A5HNPIOSSLTH7I-smm-analysis-expectations-for-production-cuts-prompt-some-enterprises-to-stockpile-in-advance-intermediate-product-payables-rebound-slightly-this-week",
+      "date": "2026-11-27",
+      "source": "SMM, недельный обзор 27.11: CIF Indonesia US$600–750, среднее 675 — минус 25 к 20.11 (13.11 — 785, 06.11 — 785, 30.10 — 850); сделок не отмечено",
+      "url": "https://news.metal.com/newscontent/Q4VFHGMQ2YQVE5ADDKBKCQ3G7VPKP7S2PUHNXPI-smm-analysis-mhp-payables-recover-as-cobalt-rebounds-sulphur-slides-further",
       "class": "В",
       "how": "SMM — еженедельно (платно); ориентир бесплатно — контрактные цены Ближнего Востока FOB (Qatar, ADNOC, KPC) раз в месяц в новостях SMM, + фрахт ~US$60–90.",
       "to_company": "Менеджмент (SIMC 05.08.2026): запас сырья на 2–3 месяца, сера закуплена ниже рынка. Значит, в себестоимость заводов спот приходит с лагом 2–3 месяца. В модели используется «эффективная» цена — средний спот за 3 месяца."
@@ -91,9 +91,9 @@
       "name": "Руда Индонезии, спот: лимонит 1,2% / сапролит 1,6%",
       "value": "24,0 / 52,4",
       "unit": "US$/т влажной",
-      "date": "2026-11-19",
-      "source": "SMM, недельный обзор руды 20.11 (цены CIF на 19.11, без изменений; сапролит 1,4–1,5% −0,1–0,2)",
-      "url": "https://news.metal.com/newscontent/RWCZI6NYDU4XWJT2YX76NXNRLHODNKHAJZ2RYHY-smm-nickel-ore-weekly-review-review-of-the-nickel-ore-markets-in-the-philippines-and-indonesia",
+      "date": "2026-11-27",
+      "source": "SMM, недельный обзор руды 27.11 (CIF Индонезия, без изменений за неделю; лимонит 1,3% — 26,0, сапролит 1,4% — 42,4, 1,5% — 47,8)",
+      "url": "https://news.metal.com/newscontent/NELAYTOJUAN65OLNVGQRG2NP2DANSE7LAVPDDAI-smm-nickel-ore-weekly-review-philippine-miners-hold-offers-firm-indonesian-nickel-ore-prices-stable-at-low-levels",
       "class": "В",
       "how": "SMM, ежедневно.",
       "to_company": "Фактическая цена лимонита у NCKL по выручке сегмента — ~US$10–18 за тонну (ниже рыночного 1,2% из-за содержания и формулы)."
@@ -165,6 +165,12 @@
   "news": {
     "sulfur": [
       {
+        "date": "2026-11-27",
+        "title": "Сера CIF Индонезия US$600–750, в среднем US$675 — ещё минус US$25 за неделю; торговля вялая",
+        "url": "https://news.metal.com/newscontent/Q4VFHGMQ2YQVE5ADDKBKCQ3G7VPKP7S2PUHNXPI-smm-analysis-mhp-payables-recover-as-cobalt-rebounds-sulphur-slides-further",
+        "src": "SMM"
+      },
+      {
         "date": "2026-11-20",
         "title": "Сера CIF Индонезия US$650–750, в среднем US$700 — минус US$85 за неделю; прошла сделка по US$650; SMM ждёт слабой консолидации",
         "url": "https://news.metal.com/newscontent/Q4XMWFOQHYUW63MZRVUJBHYF2A5HNPIOSSLTH7I-smm-analysis-expectations-for-production-cuts-prompt-some-enterprises-to-stockpile-in-advance-intermediate-product-payables-rebound-slightly-this-week",
@@ -175,51 +181,45 @@
         "title": "Ноябрьские контракты Ближнего Востока FOB: Qatar 735, KPC 720, ADNOC 740 — на US$100–150 ниже октября; спот FOB 620–640, CFR Индонезия 735–745",
         "url": "https://www.chemportal.com.tr/markets/sulphur.html",
         "src": "Chemportal"
-      },
-      {
-        "date": "2026-11-13",
-        "title": "Сера CIF Индонезия US$750–820, в среднем US$785 — без изменений за неделю; канадский груз 50 тыс. т ушёл по US$750; SMM ждёт слабой консолидации",
-        "url": "https://news.metal.com/newscontent/OYXAJGW2JYSS3J2W5USZGCNXXHVOA6N577GSW5Q-smm-analysis-nickel-and-cobalt-price-rebound-boosts-sentiment-nickel-intermediate-product-payables-edge-up-this-week",
-        "src": "SMM"
       }
     ],
     "mhp": [
+      {
+        "date": "2026-11-27",
+        "title": "MHP: никель US$12 819/т Ni (−435 за неделю), кобальт US$26 294/т Co (+6 484); payable кобальта вырос до 62% (+7 п.п.), никеля — до 84,5%; SMM ждёт боковика",
+        "url": "https://news.metal.com/newscontent/Q4VFHGMQ2YQVE5ADDKBKCQ3G7VPKP7S2PUHNXPI-smm-analysis-mhp-payables-recover-as-cobalt-rebounds-sulphur-slides-further",
+        "src": "SMM"
+      },
+      {
+        "date": "2026-11-24",
+        "title": "MHP за день: никель −US$101 до US$13 032/т Ni, кобальт +US$684 до US$21 688/т Co; payable кобальта 59%",
+        "url": "https://news.metal.com/newscontent/GEL53ZYBU3BYD7ITM5ML2J47OJIDB6EE2HHS4TI-smm-nickel-intermediate-product-daily-review-november-24-mhp-and-high-grade-nickel-matte-nickel-prices-fell-cobalt-prices-rose",
+        "src": "SMM"
+      },
       {
         "date": "2026-11-20",
         "title": "MHP подешевел вслед за никелем, кобальтовая часть перестала падать; payable слегка подросли; часть заводов запасается сырьём в ожидании сокращений выпуска",
         "url": "https://news.metal.com/newscontent/Q4XMWFOQHYUW63MZRVUJBHYF2A5HNPIOSSLTH7I-smm-analysis-expectations-for-production-cuts-prompt-some-enterprises-to-stockpile-in-advance-intermediate-product-payables-rebound-slightly-this-week",
         "src": "SMM"
-      },
-      {
-        "date": "2026-11-19",
-        "title": "MHP за день: никель −US$22/т Ni, кобальт +US$59/т Co; абсолютные цены в бесплатной части SMM не показаны",
-        "url": "https://news.metal.com/newscontent/46KR5ZMBGWZFIOLMCZ37YEKE4FG6MT5OK6RHY3I-indonesian-mhp-nickel-and-cobalt-prices-see-mixed-movements-high-grade-nickel-matte-falls",
-        "src": "SMM"
-      },
-      {
-        "date": "2026-11-13",
-        "title": "MHP подорожал вслед за никелем, кобальтовая часть подешевела; payable кобальта слегка подрос, никеля без изменений; SMM ждёт давления на рынке полупродуктов",
-        "url": "https://news.metal.com/newscontent/OYXAJGW2JYSS3J2W5USZGCNXXHVOA6N577GSW5Q-smm-analysis-nickel-and-cobalt-price-rebound-boosts-sentiment-nickel-intermediate-product-payables-edge-up-this-week",
-        "src": "SMM"
       }
     ],
     "nickel": [
       {
-        "date": "2026-11-20",
-        "title": "LME никель 17.11 дошёл до максимума с конца сентября, затем откатился на ожиданиях повышения ставки ФРС; квоты RKAB 2027 всё ещё не утверждены, Джакарта говорит о более жёсткой раздаче",
-        "url": "https://news.metal.com/newscontent/HSM7GAYYK3Y3ARYBN27Z4WJPXSMAPQGST2JMEOI-smm-analysis-ex-china-stainless-offers-hold-as-nickel-swings-and-indonesias-2027-ore-quota-stays-pending",
+        "date": "2026-11-27",
+        "title": "Квота руды RKAB 2027 всё ещё не объявлена; Индонезийский горный институт допускает, что она будет ниже 290–300 млн т этого года",
+        "url": "https://news.metal.com/newscontent/DM2JYWS5ZVN7SYWDSYVPNEJSH5MV32X3H2CK7RQ-smm-analysis-indonesian-mills-trim-offers-to-malaysia-as-year-end-lull-tests-steady-ex-china-stainless-prices",
         "src": "SMM"
       },
       {
-        "date": "2026-11-15",
-        "title": "HMA никеля 2-й половины ноября US$15 596,88 — плюс US$118 (+0,8%) к 1-й половине, тренд по-прежнему вниз",
-        "url": "https://news.metal.com/newscontent/7GQK2R6TRUXJFMGHRRBJ7YAVNSW4VAVCDEEGCMA-smm-flash-newsindonesias-nickel-hma-edges-up-in-the-second-half-of-november-but-remains-on-an-overall-downtrend",
-        "src": "ESDM через SMM"
+        "date": "2026-11-27",
+        "title": "Руда Индонезии без изменений на низах: лимонит 1,2% US$24, сапролит 1,6% US$52,4; APNI: часть руды продаётся ниже HPM, а роялти платятся от HPM",
+        "url": "https://news.metal.com/newscontent/NELAYTOJUAN65OLNVGQRG2NP2DANSE7LAVPDDAI-smm-nickel-ore-weekly-review-philippine-miners-hold-offers-firm-indonesian-nickel-ore-prices-stable-at-low-levels",
+        "src": "SMM"
       },
       {
-        "date": "2026-11-13",
-        "title": "Никель за неделю: LME 3M US$16 215 (−1,0%), SHFE −0,45%; цену держат ожидания жёстких квот RKAB 2027 и сокращений выпуска в Индонезии, но они не подтверждены",
-        "url": "https://news.metal.com/newscontent/4GL7JJTAZYQORB2JNYFKNGEZOPC64WEJ3IGYINQ-smm-weekly-review-nickel-prices-consolidate-at-highs-macro-pressure-and-expectations-for-production-cuts-counterbalance-each-other",
+        "date": "2026-11-20",
+        "title": "LME никель 17.11 дошёл до максимума с конца сентября, затем откатился на ожиданиях повышения ставки ФРС; квоты RKAB 2027 всё ещё не утверждены, Джакарта говорит о более жёсткой раздаче",
+        "url": "https://news.metal.com/newscontent/HSM7GAYYK3Y3ARYBN27Z4WJPXSMAPQGST2JMEOI-smm-analysis-ex-china-stainless-offers-hold-as-nickel-swings-and-indonesias-2027-ore-quota-stays-pending",
         "src": "SMM"
       }
     ]

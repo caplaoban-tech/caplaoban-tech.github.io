@@ -59,6 +59,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 
 // вкладки по темам: data/themes.json (тема → тикеры); #nickel в адресе открывает вкладку
 let THEMES = [], BRIEFS = [], COS = [];
+// пока данные не пришли (или не загрузились), списки не перерисовываем: иначе смена вкладки затирает «Загружаю…» и сообщение об ошибке
+let BRIEFS_OK = false, COS_OK = false;
 const themeOf = t => (THEMES.find(x => x.tickers.includes(t)) || {}).id || "other";
 // якоря разделов (#briefs, #companies, #news) — не темы: для них «Все»
 const cur = () => { const h = (location.hash || "#all").slice(1); return THEMES.some(t => t.id === h) ? h : "all"; };
@@ -71,15 +73,22 @@ const pick = xs => cur() === "all" ? xs : xs.filter(x => themeOf(x.ticker) === c
 // разборы: сначала 6 свежих, остальные — кнопкой (на телефоне лента разборов была ≈4 800 px)
 const BRIEF_FIRST = 6; let BRIEF_ALL = false;
 function drawBriefs() {
+  if (!BRIEFS_OK) return;
   const all = pick(BRIEFS), more = document.getElementById("brief-more");
   const list = BRIEF_ALL ? all : all.slice(0, BRIEF_FIRST), rest = all.length - list.length;
   more.hidden = rest <= 0;
   if (rest > 0) more.textContent = `Показать ещё ${rest} ${rest % 10 === 1 && rest % 100 !== 11 ? "разбор" : [2,3,4].includes(rest % 10) && ![12,13,14].includes(rest % 100) ? "разбора" : "разборов"}`;
   document.getElementById("brief-list").innerHTML = list.length ? list.map(b => `<a class="panel bcard" href="${esc(b.url)}"><span class="hd"><span class="tk">${esc(b.ticker)}</span>${esc(b.name)} · ${esc(b.period)} · ${fmtDate(b.date)}</span><span class="tt">${esc(b.card)}</span><span class="kv">${b.kpis.map(k => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("")}</span></a>`).join("") : '<p class="note">В этой теме коротких разборов пока нет — подробные ниже.</p>';
 }
-Promise.all([fetch("data/themes.json").then(r => r.json()).catch(() => []), fetch("data/briefs.json").then(r => r.json())]).then(([t, b]) => {
-  THEMES = Array.isArray(t) ? t : []; BRIEFS = b; drawTabs(); drawBriefs(); if (COS.length) drawCos(); drawNews();
-}).catch(() => { document.getElementById("brief-list").innerHTML = '<p class="note">Не удалось загрузить разборы. Обновите страницу.</p>'; });
+// ответ 4xx/5xx — тоже ошибка загрузки, а не «пустая тема»
+const getJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ": " + r.status); return r.json(); });
+const briefsFail = () => { BRIEFS_OK = false; document.getElementById("brief-list").innerHTML = '<p class="note">Не удалось загрузить разборы. Обновите страницу.</p>'; };
+// темы и разборы грузятся независимо: сбой разборов не отменяет вкладки и фильтр ленты
+Promise.all([getJson("data/themes.json").catch(() => []), getJson("data/briefs.json").then(b => { if (!Array.isArray(b)) throw new Error("briefs"); return b; }).catch(() => null)]).then(([t, b]) => {
+  THEMES = Array.isArray(t) ? t : [];
+  if (b) { BRIEFS = b; BRIEFS_OK = true; try { drawBriefs(); } catch (e) { briefsFail(); } } else briefsFail();
+  drawTabs(); if (COS_OK) drawCos(); drawNews();
+});
 window.addEventListener("hashchange", () => { BRIEF_ALL = false; drawTabs(); drawBriefs(); drawCos(); });
 document.getElementById("brief-more").addEventListener("click", () => {
   BRIEF_ALL = true; drawBriefs();
@@ -88,6 +97,7 @@ document.getElementById("brief-more").addEventListener("click", () => {
 });
 
 function drawCos() {
+  if (!COS_OK) return;
   const list = pick(COS.filter(c => !c.draft));
   document.getElementById("co-list").innerHTML = (list.length ? list : []).map(c => {
     if (c.soon) {
@@ -101,8 +111,8 @@ function drawCos() {
     return `<a class="panel co" href="${esc(c.url)}"><span class="tk">${esc(c.ticker)}</span><span class="nm">${esc(c.name)}</span>${px}<span class="sub">${esc(c.sector)}${kind}${verdict} · обновлено ${fmtDate(c.updated)}</span></a>`;
   }).join("") || '<p class="note">В этой теме подробных разборов пока нет.</p>';
 }
-fetch("data/companies.json").then(r => r.json()).then(list => { COS = list; if (THEMES.length || BRIEFS.length) drawTabs(); drawCos();
-}).catch(() => { document.getElementById("co-list").innerHTML = '<p class="note">Не удалось загрузить список компаний. Обновите страницу.</p>'; });
+getJson("data/companies.json").then(list => { if (!Array.isArray(list)) throw new Error("companies"); COS = list; COS_OK = true; if (THEMES.length || BRIEFS.length) drawTabs(); drawCos();
+}).catch(() => { COS_OK = false; document.getElementById("co-list").innerHTML = '<p class="note">Не удалось загрузить список компаний. Обновите страницу.</p>'; });
 
 // лента: по теме вкладки, сначала 10 свежих, дальше по 20 кнопкой
 let NEWS = null, SHOWN = 10;
@@ -121,9 +131,9 @@ document.getElementById("feed-more").addEventListener("click", () => {
   if (li) { const a = li.querySelector("a"); if (a) a.focus(); else { li.tabIndex = -1; li.focus(); } }
 });
 window.addEventListener("hashchange", () => { SHOWN = 10; drawNews(); });
-fetch("data/news.json").then(r => r.json()).then(items => {
+getJson("data/news.json").then(items => {
   NEWS = items.slice().sort((a, b) => (b.date || "").localeCompare(a.date || "")); drawNews();
-}).catch(() => { document.getElementById("feed").innerHTML = '<li><span></span><span class="note">Не удалось загрузить ленту. Обновите страницу.</span></li>'; });
+}).catch(() => { NEWS = null; document.getElementById("feed").innerHTML = '<li><span></span><span class="note">Не удалось загрузить ленту. Обновите страницу.</span></li>'; });
 </script>
 </body>
 </html>

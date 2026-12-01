@@ -9,8 +9,8 @@
   "headline": "Рудник одного покупателя: прибыль за 9М2026 упала вдвое, дивиденд 2026 г. выплачен из кассы, а свободных акций на бирже почти не осталось",
   "description": "Cita Mineral Investindo (CITA): бокситовый рудник в Западном Калимантане и 30% глинозёмного завода WHW, которым управляет China Hongqiao. Оценка по частям, чувствительность к глинозёму, боксите и курсу, риски связанных сторон.",
   "price": {
-    "value": 2780,
-    "date": "2026-11-30",
+    "value": 2800,
+    "date": "2026-12-01",
     "currency": "Rp",
     "source": "Yahoo Finance (CITA.JK), закрытие",
     "url": "https://finance.yahoo.com/quote/CITA.JK/",
@@ -117,7 +117,7 @@
         ],
         "source": "Bank Indonesia, JISDOR",
         "url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "class": "В",
         "to_company": "Боксит и глинозём продаются в долларах, затраты рудника в основном в рупиях: слабая рупия повышает прибыль в рупиях сразу, без лага."
       },

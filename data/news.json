@@ -1,6 +1,26 @@
 [
   {
     "date": "2026-11-30",
+    "title": "SIMP: Salim Ivomas Pratama подала корректировку реестра за октябрь: доля контролирующей Indofood Agri Resources осталась 73,46%, free float вырос с 12,79% до 12,84%, а число акционеров с SID снизилось на 621 до 20 884",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ Codex, документ прочитан целиком",
+    "tickers": [
+      "SIMP"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SIMP_E009_fa58cae0-2ae6-4cee-a223-c2e959e7b122-20261130180924.pdf"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "UNVR: Unilever Indonesia повторно подала приглашение на внеочередное собрание с предложением погасить все 168 766 700 казначейских акций, выкупленных в 2025 году",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ Codex, документ прочитан частично",
+    "tickers": [
+      "UNVR"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_UNVR_E002_f200587d-b392-4817-887e-45f5ccb3e0b1-20261130213418.pdf"
+  },
+  {
+    "date": "2026-11-30",
     "title": "CITA: прибыль 9М2026 ≈Rp1,01 трлн (−50% г/г), III кв. Rp383 млрд (+2%); дивиденд 2026 г. = 101% прибыли за 12 мес.; концентрация владения 99,16% (список HSC), правило free float 12,5% к 31.03.2027",
     "src": "Cap Laoban",
     "tickers": [
@@ -725,59 +745,5 @@
     "title": "NCKL: доля в новом капексе HPL/ONC по проспекту Lygend ≈ Rp7,5 трлн взносом в капитал; акции ассоциатов заложены под кредиты Lygend",
     "src": "Cap Laoban",
     "url": "nckl/"
-  },
-  {
-    "date": "2026-10-23",
-    "title": "BMRI — III кв. 2026: прибыль акционерам Rp15,12 трлн (+14% к III кв. 2025); за 9М: Rp45,53 трлн (+21% к 9М 2025)",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "BMRI"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261023231823-64642-0/FinancialStatement-2026-III-BMRI.pdf"
-  },
-  {
-    "date": "2026-10-23",
-    "title": "LSIP: LSIP объявила биржевой выкуп акций на сумму до Rp750 млрд из собственных денежных средств без учёта комиссий; количество выкупаемых акций не превысит 20% оплаченного капитала с соблюдением требований к свободному обращению",
-    "src": "раскрытие на idx.co.id",
-    "tickers": [
-      "LSIP"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/0884db7e64_fba905f667.pdf"
-  },
-  {
-    "date": "2026-10-22",
-    "tickers": [
-      "NCKL"
-    ],
-    "title": "Китайские производители обсуждают сокращение MHP на 50% и NPI на 20% в Индонезии",
-    "src": "Reuters, SMM",
-    "url": "https://news.metal.com/newscontent/104173852-smm-analysis-indonesian-nickel-output-cut-talk-gathers-pace-but-the-case-for-cutting-diverges-across-the-supply-chain"
-  },
-  {
-    "date": "2026-10-22",
-    "tickers": [
-      "IDX"
-    ],
-    "title": "Прабово о возможном понижении статуса MSCI: «Индонезия не дрогнет». IHSG +1,7%",
-    "src": "Warta Ekonomi",
-    "url": "https://wartaekonomi.co.id/read642729/ihsg-bangkit-17-ke-level-5419-usai-prabowo-tantang-msci"
-  },
-  {
-    "date": "2026-10-21",
-    "tickers": [
-      "NCKL"
-    ],
-    "title": "LME никель выше US$16 000 на ожиданиях сокращений",
-    "src": "Bloomberg / The Edge",
-    "url": "https://theedgemalaysia.com/node/822689"
-  },
-  {
-    "date": "2026-10-16",
-    "tickers": [
-      "NCKL"
-    ],
-    "title": "Квота RKAB-2026 на руду поднята до ~290 млн т",
-    "src": "SMM",
-    "url": "https://news.metal.com/newscontent/104162642-smm-nickel-flash-indonesia-approves-revised-2026-rkab-nickel-ore-production-quota-of-approximately-290-million-tonnes"
   }
 ]

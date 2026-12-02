@@ -5,7 +5,7 @@
 Запуск: python3 tools/q_reports.py [тикер ...]  — без аргументов собирает все файлы data/quarters/*.json.
 Прогноз в JSON не правится задним числом: новый прогноз — новая запись с новой датой.
 """
-import json, sys, html
+import json, sys, html, calendar, datetime, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +28,52 @@ def sgn(x):
 
 def tot(d):
     return d["own"] + d["assoc"] if d else None
+
+
+def single(D):
+    """Один ряд без второй части (у компании нет ассоциатов): подпись второй части «—» и везде 0."""
+    return D.get("parts", PARTS)[1] == "—" and not any(
+        (q.get(k) or {}).get("assoc") for q in D["quarters"] for k in ("fact", "forecast"))
+
+
+def late_after(s):
+    """Последний день, когда отчёт ещё «ждём» (YYYY-MM-DD): сама дата или конец месяца, если указан только месяц.
+    Неверная дата — None (тогда просто «ждём» без срока)."""
+    if not isinstance(s, str) or not re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", s):
+        return None
+    try:
+        p = [int(x) for x in s.split("-")]
+        if len(p) == 2:
+            p.append(calendar.monthrange(p[0], p[1])[1])
+        return datetime.date(*p).isoformat()
+    except (ValueError, calendar.IllegalMonthError):
+        return None
+
+
+def when_ru(s):
+    """«16.11.2026» или «в марте 2027» — для фразы «отчёт ожидался …»."""
+    p = s.split("-")
+    if len(p) == 3:
+        return dt(s)
+    mon = ["январе", "феврале", "марте", "апреле", "мае", "июне", "июле", "августе", "сентябре", "октябре", "ноябре", "декабре"]
+    return f"в {mon[int(p[1]) - 1]} {p[0]}"
+
+
+TODAY = datetime.date.today().isoformat()
+
+# Отметка «ждём» переключается в браузере, когда дата отчёта прошла, а факт ещё не внесён (страница статична).
+LATE_JS = """<script>(function(){var d=new Date(),t=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);
+document.querySelectorAll("[data-after]").forEach(function(e){var l=t>e.getAttribute("data-after");e.textContent=e.getAttribute(l?"data-late":"data-wait");});})();</script>"""
+
+
+def waiting(rep, wait, late):
+    """Текст «ждём» с датой; если дата прошла — «отчёт вышел, факт не внесён». Сразу на сборке и заново в браузере."""
+    a = late_after(rep.get("date") or "")
+    if not a:
+        print(f"  ! дата отчёта не распознана: {rep.get('date')!r} — показываю «{wait}»", file=sys.stderr)
+        return E(wait)
+    return (f'<span data-after="{E(a)}" data-wait="{E(wait)}" data-late="{E(late)}">'
+            f'{E(late if TODAY > a else wait)}</span>')
 
 
 HEAD = """<!doctype html>
@@ -80,6 +126,7 @@ svg text{{font-family:var(--mono);font-size:17px;fill:var(--muted)}} svg .lbl{{f
 def chart(D):
     """Пары столбцов по кварталам: прогноз (контур) и факт (заливка), каждый — свой бизнес + ассоциаты."""
     Q = D["quarters"]
+    one = single(D)
     mx = max(max(tot(q.get("fact")) or 0, tot(q.get("forecast")) or 0) for q in Q) * 1.15
     W, H, pb, pt = 640, 300, 36, 28
     slot = W / len(Q)
@@ -96,7 +143,7 @@ def chart(D):
                 s.append(f'<text x="{x + bw / 2:.1f}" y="{H - pb - 6}" text-anchor="middle">—</text>')
                 continue
             b = 0
-            for part, col in (("own", "--steel"), ("assoc", "--ore")):
+            for part, col in (("own", "--steel"),) + (() if one else (("assoc", "--ore"),)):
                 y0, y1 = y(b), y(b + d[part])
                 st = f"fill:var({col})" if solid else f"fill:none;stroke:var({col});stroke-width:2;stroke-dasharray:4 3"
                 s.append(f'<rect x="{x:.1f}" y="{y1:.1f}" width="{bw:.1f}" height="{max(0, y0 - y1):.1f}" rx="2" style="{st}"/>')
@@ -113,7 +160,7 @@ PARTS = ("Свой бизнес", "Доля прибыли ассоциатов"
 def legend(D):
     own, assoc = D.get("parts", PARTS)
     return (f'<div class="legend"><span><i style="background:var(--steel)"></i>{E(own)}</span>'
-            f'<span><i style="background:var(--ore)"></i>{E(assoc)}</span>'
+            + ("" if single(D) else f'<span><i style="background:var(--ore)"></i>{E(assoc)}</span>') +
             '<span><i style="background:none;border:2px dashed var(--muted)"></i>Прогноз (контур) · факт (заливка)</span></div>')
 
 
@@ -124,7 +171,7 @@ def index_page(D, base):
         dev = sgn(tot(fa) - tot(fc)) if fc and fa else "—"
         link = f'<a href="{q["id"]}/">{E(q["label"])}</a>' if q.get("checks") else E(q["label"])
         rows += (f'<tr><td>{link}</td><td>{num(tot(fc)) + "<br><small class=muted>" + dt(fc["date"]) + "</small>" if fc else "—"}</td>'
-                 f'<td>{num(tot(fa)) if fa else "ждём"}</td><td>{dev}</td></tr>')
+                 f'<td>{num(tot(fa)) if fa else waiting(q.get("report") or {}, "ждём", "не внесён")}</td><td>{dev}</td></tr>')
     cards = ""
     for q in D["quarters"]:
         fc, fa = q.get("forecast"), q.get("fact")
@@ -133,8 +180,14 @@ def index_page(D, base):
         line = (q.get("headline") or q.get("short") or (fc or {}).get("note") or "")
         val = f'факт {num(tot(fa))}' if fa else f'прогноз {num(tot(fc))}'
         rep = q.get("report") or {}
-        when = ("ждём · " if rep.get("due") else "") + (dt(rep["date"]) if rep.get("date") else "")
-        cards += (f'<{tag} class="qcard"{href}><span class="eyebrow">{E(q["label"])} · {E(when)}</span>'
+        if fa:
+            when = E(dt(rep["date"]) if rep.get("date") else "")
+        elif not late_after(rep.get("date")):
+            when = "ждём"
+        else:
+            when = waiting(rep, "ждём · " + when_ru(rep["date"]),
+                           f'отчёт ожидался {when_ru(rep["date"])} · факт ещё не внесён')
+        cards += (f'<{tag} class="qcard"{href}><span class="eyebrow">{E(q["label"])} · {when}</span>'
                   f'<span class="num">{val}</span><span class="note">{E(line)}</span></{tag}>')
     body = f"""    <section class="stack" style="padding-block:4px 2px">
       <div class="eyebrow">{E(D["ticker"])} · отчётность по кварталам · обновлено {dt(D["updated"])}</div>
@@ -150,7 +203,8 @@ def index_page(D, base):
       <div class="eyebrow">Сводка</div>
       <div class="tbl"><table class="qt"><thead><tr><th>Квартал</th><th>Прогноз</th><th>Факт</th><th>Разница</th></tr></thead><tbody>{rows}</tbody></table></div>
     </section>
-    <section class="qcards">{cards}</section>"""
+    <section class="qcards">{cards}</section>
+    {LATE_JS}"""
     nav = f'<a href="{base}">Разбор {E(D["ticker"])}</a>'
     return HEAD.format(title=f'{D["name"]} ({D["ticker"]}) — прогноз и факт по кварталам', desc=f'{D["name"]}: прогноз и факт по кварталам', nav=nav, body=body)
 
@@ -181,16 +235,18 @@ def quarter_page(D, q, base):
     fc, fa = q.get("forecast"), q["fact"]
     own, assoc = D.get("parts", PARTS)
     v = lambda d, k: num(d[k]) if k != "t" else num(tot(d))
+    parts = (((f"<b>{E(own)}</b>", "t"),) if single(D) else
+             ((E(own), "own"), (E(assoc), "assoc"), ("<b>Прибыль акционерам</b>", "t")))
     if fc:
         cmp_rows = "".join(
             f'<tr><td>{n}</td><td>{v(fc, k)}</td><td><b>{v(fa, k)}</b></td>'
             f'<td>{sgn((fa[k] - fc[k]) if k != "t" else tot(fa) - tot(fc))}</td></tr>'
-            for n, k in ((E(own), "own"), (E(assoc), "assoc"), ("<b>Прибыль акционерам</b>", "t")))
+            for n, k in parts)
         cmp_head = f'<th></th><th>Прогноз {dt(fc["date"])}</th><th>Факт</th><th>Разница</th>'
-        cmp_note = f'Прогноз: {E(fc["src"])}. {E(fc.get("note", ""))}.'
+        cmp_note = "Прогноз: " + ". ".join(E(x.strip().rstrip(".")) for x in (fc["src"], fc.get("note") or "") if x.strip()) + "."
     else:
         cmp_rows = "".join(f'<tr><td>{n}</td><td>—</td><td><b>{v(fa, k)}</b></td><td>—</td></tr>'
-                           for n, k in ((E(own), "own"), (E(assoc), "assoc"), ("<b>Прибыль акционерам</b>", "t")))
+                           for n, k in parts)
         cmp_head = '<th></th><th>Прогноз</th><th>Факт</th><th>Разница</th>'
         cmp_note = E(q.get("short") or "Прогноза не было.")
     T = q["table"]

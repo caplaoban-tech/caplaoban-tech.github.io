@@ -238,3 +238,13 @@ table.mk td:nth-child(4){white-space:normal;min-width:160px;font-size:12px}
 .tab{flex:0 0 auto;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel);white-space:nowrap}
 .tab:hover{text-decoration:none;border-color:var(--red);color:var(--ink)}
 .tab.on{background:var(--red);border-color:var(--red);color:#fff}
+/* «Ещё в теме на сайте» (assets/related.js) */
+.related ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.related li+li{border-top:1px solid var(--line)}
+.related li a{display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:10px 2px;color:var(--ink)}
+.related li a:hover{text-decoration:none}
+.related li a:hover .rn{text-decoration:underline}
+.related li .num{font-size:13px;color:var(--muted)}
+.related .rn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.related .chip{max-width:11em;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:480px){.related li a{grid-template-columns:4.2em minmax(0,1fr)}.related .chip{grid-column:2;justify-self:start;max-width:100%;white-space:normal;overflow:visible}}

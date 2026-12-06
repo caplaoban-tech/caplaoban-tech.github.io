@@ -7,7 +7,7 @@
 
 Ошибки (ERROR) блокируют публикацию, предупреждения (WARN) — нет.
 """
-import argparse, datetime as dt, functools, http.server, json, pathlib, re, socketserver, sys, threading
+import argparse, datetime as dt, functools, http.server, json, os, pathlib, re, socketserver, sys, threading
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKIP_DIRS = {".git", ".github", "node_modules", "__pycache__", ".claude"}
@@ -252,12 +252,38 @@ def check_render(shots):
         srv.shutdown()
 
 
+PW_PY = pathlib.Path("/tmp/pwvenv/bin/python")          # окружение планового прогона (память flow-scheduling)
+PW_LIBS = "/tmp/pwlibs/root/usr/lib/x86_64-linux-gnu"   # libnss3/libnspr4/libasound2 для chromium без root
+
+
+def reexec_with_playwright():
+    """Системный python3 без Playwright молча пропускал рендер (06.12.2026: «рендер не проверен» в каждом прогоне).
+    Если Playwright нет, а /tmp/pwvenv есть — перезапуститься там один раз; иначе остаётся прежнее предупреждение."""
+    try:
+        import playwright.sync_api  # noqa: F401
+        return
+    except ImportError:
+        pass
+    if os.environ.get("CHECK_SITE_REEXEC") or not PW_PY.exists():
+        return
+    env = dict(os.environ, CHECK_SITE_REEXEC="1")
+    if pathlib.Path(PW_LIBS).is_dir():
+        env["LD_LIBRARY_PATH"] = ":".join(x for x in (PW_LIBS, env.get("LD_LIBRARY_PATH")) if x)
+    print(f"Playwright нет в {sys.executable} — перезапуск в {PW_PY}", flush=True)
+    try:
+        os.execve(str(PW_PY), [str(PW_PY), "-I", str(pathlib.Path(__file__).resolve()), *sys.argv[1:]], env)
+    except OSError as e:   # битое окружение не должно отменять статические проверки
+        print(f"перезапуск не удался ({e}) — продолжаю без рендера", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fix", action="store_true")
     ap.add_argument("--no-render", action="store_true")
     ap.add_argument("--shots")
     a = ap.parse_args()
+    if not a.no_render:
+        reexec_with_playwright()
     check_html(); check_branding(); check_data(a.fix)
     if not a.no_render:
         check_render(a.shots)

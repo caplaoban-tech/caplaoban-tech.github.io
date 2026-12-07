@@ -2,7 +2,8 @@
 :root{
   --bg:#fdf9f3; --panel:#ffffff; --ink:#1b1a19; --muted:#6b645c; --line:#e7dfd4;
   --red:#d92b21; --red-soft:#fbe9e6; --steel:#8a8f96; --ore:#d9822b;
-  --good:#1f8a5b; --warn:#b7791f; --bad:#c2413b;
+  --good:#18744c; --warn:#94600f; --bad:#c2413b;
+  --red-ink:#b8231b; --on-red:#fff; /* текст на --red-soft и на --red: контраст ≥4,5 */
   --display:"M PLUS Rounded 1c","Golos Text",system-ui,sans-serif;
   --body:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -10,7 +11,8 @@
 @media (prefers-color-scheme: dark){:root{
   --bg:#141210; --panel:#1d1a17; --ink:#efe9e2; --muted:#a59d93; --line:#2f2a25;
   --red:#ef5248; --red-soft:#3a1c19; --steel:#9aa0a8; --ore:#e89a4c;
-  --good:#45c08a; --warn:#e0a947; --bad:#ef6e66; color-scheme:dark}}
+  --good:#45c08a; --warn:#e0a947; --bad:#ef6e66;
+  --red-ink:#f47b73; --on-red:#141210; color-scheme:dark}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
@@ -40,12 +42,13 @@ p{margin:0}
 /* карточки компаний */
 .co{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;color:var(--ink)}
 .co:hover{text-decoration:none;border-color:var(--red)}
-.co .tk{font-family:var(--mono);font-weight:600;font-size:13px;background:var(--red-soft);color:var(--red);border-radius:8px;padding:6px 8px}
+.co .tk{font-family:var(--mono);font-weight:600;font-size:13px;background:var(--red-soft);color:var(--red-ink);border-radius:8px;padding:6px 8px}
 .co .nm{font-weight:600}
 .co .px{text-align:right}
 .co .px b{font-family:var(--display);font-size:20px}
 .co .sub{grid-column:2/4;font-size:13px;color:var(--muted)}
-.co.soon{opacity:.55;pointer-events:none}
+.co.soon{background:transparent;border-style:dashed;pointer-events:none}
+.co.soon .tk{background:none;border:1px dashed var(--line);padding:5px 7px;color:var(--muted)}
 /* KPI */
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media (min-width:720px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -84,7 +87,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px}
 @media (prefers-reduced-motion:reduce){.flash{animation:none}}
 .seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:13px;padding:8px 6px;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--red);color:#fff}
+.seg button[aria-pressed=true]{background:var(--red);color:var(--on-red)}
 .seg button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .result{display:flex;flex-direction:column;gap:10px}
 .big{font-family:var(--display);font-weight:800;font-size:44px;line-height:1}
@@ -226,7 +229,7 @@ table.mk td:nth-child(4){white-space:normal;min-width:160px;font-size:12px}
 .bcard{display:flex;flex-direction:column;gap:8px;color:var(--ink)}
 .bcard:hover{text-decoration:none;border-color:var(--red)}
 .bcard .hd{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.bcard .tk{font-family:var(--mono);font-weight:600;font-size:13px;background:var(--red-soft);color:var(--red);border-radius:8px;padding:4px 8px}
+.bcard .tk{font-family:var(--mono);font-weight:600;font-size:13px;background:var(--red-soft);color:var(--red-ink);border-radius:8px;padding:4px 8px}
 .bcard .tt{font-family:var(--display);font-weight:800;font-size:19px;line-height:1.25}
 .bcard .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .bcard .kv div{display:flex;flex-direction:column;gap:2px;min-width:0}
@@ -237,7 +240,7 @@ table.mk td:nth-child(4){white-space:normal;min-width:160px;font-size:12px}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:0 0 auto;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel);white-space:nowrap}
 .tab:hover{text-decoration:none;border-color:var(--red);color:var(--ink)}
-.tab.on{background:var(--red);border-color:var(--red);color:#fff}
+.tab.on{background:var(--red);border-color:var(--red);color:var(--on-red)}
 /* «Ещё в теме на сайте» (assets/related.js) */
 .related ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .related li+li{border-top:1px solid var(--line)}

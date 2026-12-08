@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "DKFT: На конец ноября PT Jinsheng Mining сохранила 65,7754% акций DKFT, а free float остался на уровне 30,43%",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ Codex, документ прочитан целиком",
+    "tickers": [
+      "DKFT"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_DKFT_E009_0482ca7e-6b12-4c45-b72f-69932ef71c79-20261208083101.pdf"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "CITA: На конец ноября PT Harita Jayaraya контролировала 60,455% акций CITA, а Glencore International Investments Ltd. через Citibank Hong Kong держала 31,613%",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ Codex, документ прочитан целиком",
+    "tickers": [
+      "CITA"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_CITA_E009_fd186a20-aa81-4ffa-aac3-777a43eecdb0-20261208091753.pdf"
+  },
+  {
     "date": "2026-12-07",
     "title": "UNVR: IDX запросила обоснование продажи пищевого бизнеса UNVR, расчёт цены и оценку последствий сделки",
     "src": "раскрытие на idx.co.id",
@@ -731,23 +751,5 @@
     "title": "CRRC Times Electric: половина цены H-акции — деньги на счетах, премия A-акции 106%; прибыль даёт железная дорога, а не IGBT. Новый разбор",
     "src": "Cap Laoban",
     "url": "3898/"
-  },
-  {
-    "date": "2026-10-25",
-    "tickers": [
-      "A-акции"
-    ],
-    "title": "Китай: роботы и ИИ дешевле 15 прибылей. Из 452 дешёвых A-акций в теме 13, без видимой ловушки одна (Ecovacs); память — на пике цикла",
-    "src": "Cap Laoban",
-    "url": "a-robots/"
-  },
-  {
-    "date": "2026-10-25",
-    "tickers": [
-      "A+H"
-    ],
-    "title": "Китай A+H: из 121 компании дешевле 15 прибылей фильтр ловушек и пика цикла оставил 36 кандидатов; справка, чем H-акция отличается от A",
-    "src": "Cap Laoban",
-    "url": "ah/"
   }
 ]

@@ -1,7 +1,7 @@
 /* Cap Laoban — «терминал» компании: цена A/H, отчётность по годам и кварталам, дивиденды, сегменты.
    Данные: /data/fin/<тикер>.json (собирает china-reports/terminal/scripts/build_terminal.py)
    и /data/history/<тикер>_px.csv (date,a,h,hkdcny — дописывает робот scripts/update_market.py).
-   Подключается на странице компании: <section id="terminal" hidden></section> + этот скрипт. Нет файла — блок и пункт меню скрыты. */
+   Подключается на странице компании: <section id="terminal" hidden></section> + этот скрипт. Нет файла или тикера в data/terminals.json — блок и пункт меню скрыты. */
 (function () {
   const box = document.getElementById("terminal");
   if (!box) return;
@@ -17,10 +17,15 @@
   const pct = (x, d = 1) => x == null || !isFinite(x) ? "—" : (x > 0 ? "+" : "") + nf(x, d) + "%";
   const dRu = s => s ? `${s.slice(8, 10)}.${s.slice(5, 7)}.${s.slice(0, 4)}` : "";
 
-  Promise.all([
-    fetch(`/data/fin/${tk}.json${ver}`).then(r => r.ok ? r.json() : null),
-    fetch(`/data/history/${tk}_px.csv${ver}`).then(r => r.ok ? r.text() : null),
-  ]).then(([F, csv]) => { if (F && csv) render(F, parse(csv)); else off(); }).catch(off);
+  // Список компаний с терминалом (data/terminals.json) — чтобы страницы без терминала не запрашивали несуществующие файлы (404).
+  // Нет списка или он не читается — по-старому пробуем файлы напрямую.
+  fetch(`/data/terminals.json${ver}`).then(r => r.ok ? r.json() : null).catch(() => null).then(idx => {
+    if (Array.isArray(idx) && !idx.includes(tk)) return off();
+    return Promise.all([
+      fetch(`/data/fin/${tk}.json${ver}`).then(r => r.ok ? r.json() : null),
+      fetch(`/data/history/${tk}_px.csv${ver}`).then(r => r.ok ? r.text() : null),
+    ]).then(([F, csv]) => { if (F && csv) render(F, parse(csv)); else off(); });
+  }).catch(off);
 
   function parse(t) {
     return t.trim().split("\n").slice(1).map(l => { const [d, a, h, fx] = l.split(","); return { d, a: a ? +a : null, h: h ? +h : null, fx: fx ? +fx : null }; });

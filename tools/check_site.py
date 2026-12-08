@@ -154,8 +154,33 @@ def check_nckl():
         warn(f"nckl: вывод сделан при {a['ps']} (цена {a['price']}), модель сейчас {now:.0f} при цене {d['price']['value']} — на странице плашка «пересматривается»")
 
 
+def check_terminal_index(fix):
+    """data/terminals.json — список тикеров с терминалом (есть и data/fin/<тикер>.json, и data/history/<тикер>_px.csv).
+    terminal.js по нему решает, запрашивать ли файлы. Нет тикера в списке → терминал не покажется (ERROR);
+    лишний тикер → снова 404 в консоли (WARN). --fix переписывает список по файлам."""
+    ip = ROOT / "data" / "terminals.json"
+    want = sorted(f.stem for f in (ROOT / "data" / "fin").glob("*.json")
+                  if (ROOT / "data" / "history" / f"{f.stem}_px.csv").exists())
+    try:
+        have = json.loads(ip.read_text(encoding="utf-8")) if ip.exists() else None
+    except Exception:
+        have = None
+    if have == want:
+        return
+    if fix:   # атомарно: временный файл → замена, чтобы страница не прочла обрезанный список
+        tmp = ip.with_suffix(".json.tmp"); tmp.write_text(json.dumps(want) + "\n", encoding="utf-8"); os.replace(tmp, ip)
+        print("data/terminals.json пересобран:", ", ".join(want)); return
+    if not (isinstance(have, list) and all(isinstance(x, str) for x in have)):
+        warn("data/terminals.json нет, не читается или не список тикеров — страницы без терминала запрашивают несуществующие файлы (запустите с --fix)"); return
+    if set(want) - set(have):
+        err(f"data/terminals.json: нет {', '.join(sorted(set(want) - set(have)))} — терминал на странице не покажется (запустите с --fix)")
+    if set(have) - set(want):
+        warn(f"data/terminals.json: лишние {', '.join(sorted(set(have) - set(want)))} — файлов терминала нет (запустите с --fix)")
+
+
 def check_data(fix):
     check_nckl()
+    check_terminal_index(fix)
     for p in sorted((ROOT / "data").glob("*.json")):
         d = load_json(p)
         if isinstance(d, dict) and d.get("schema") == 1 and d.get("kind") == "company":

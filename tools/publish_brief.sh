@@ -21,7 +21,7 @@ OUT=$(LD_LIBRARY_PATH=/tmp/pwlibs/root/usr/lib/x86_64-linux-gnu $PY tools/check_
 echo "$OUT"
 case "$OUT" in *"ошибок 0"*) ;; *) echo "проверка не прошла — не публикую"; exit 1;; esac
 t=$(echo "$T" | tr 'A-Z' 'a-z')
-git add "data/briefs/$t.json" "briefs/$t" data/briefs.json data/companies.json
+git add "data/briefs/$t.json" "briefs/$t" data/briefs.json data/companies.json feed.xml
 git -c user.name=caplaoban-tech -c user.email=caplaoban-tech@users.noreply.github.com commit -q -m "$MSG"
 git pull -q --rebase --autostash origin main && git push -q origin main
 git log --oneline -1

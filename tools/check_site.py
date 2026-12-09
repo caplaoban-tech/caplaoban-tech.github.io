@@ -50,7 +50,7 @@ def check_html():
 
 
 def check_branding():
-    for p in public_files({".html", ".json", ".js", ".css", ".svg"}, with_templates=True):
+    for p in public_files({".html", ".json", ".js", ".css", ".svg", ".xml"}, with_templates=True):
         s = p.read_text(encoding="utf-8", errors="replace")
         if re.search(r"claude\.ai|anthropic\.com", s, re.I):
             err(f"{rel(p)}: в публичном файле есть ссылка на claude.ai/anthropic — на сайте её быть не должно")
@@ -216,6 +216,24 @@ def check_data(fix):
     if changed:
         cp.write_text("[\n" + ",\n".join("  " + json.dumps(c, ensure_ascii=False) for c in lst) + "\n]\n", encoding="utf-8")
         print("data/companies.json синхронизирован с данными компаний")
+    check_feed(fix)
+
+
+def check_feed(fix):
+    """feed.xml (лента Atom) собирается tools/feed.py из briefs.json и companies.json — не должна отставать."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import feed
+    f = ROOT / "feed.xml"
+    try:
+        new = feed.build()
+    except Exception as e:   # битые данные ленты — ошибка публикации, а не падение всей проверки
+        err(f"feed.xml не собирается из данных: {e!r}"); return
+    if f.exists() and f.read_text(encoding="utf-8") == new:
+        return
+    if fix:
+        f.write_text(new, encoding="utf-8"); print("feed.xml обновлён")
+    else:
+        warn("feed.xml отстаёт от data/briefs.json / data/companies.json (запустите с --fix или tools/feed.py)")
 
 
 def check_render(shots):
@@ -309,6 +327,8 @@ def main():
     a = ap.parse_args()
     if not a.no_render:
         reexec_with_playwright()
+    if a.fix:
+        check_feed(True)   # до проверки ссылок: отсутствующий feed.xml не должен давать ERROR в том же прогоне
     check_html(); check_branding(); check_data(a.fix)
     if not a.no_render:
         check_render(a.shots)

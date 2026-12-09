@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Cap Laoban — новые разборы</title>
+  <subtitle>Акции Азии в цифрах: короткие разборы отчётов и подробные разборы компаний</subtitle>
+  <link rel="alternate" type="text/html" href="https://caplaoban.com/"/>
+  <link rel="self" type="application/atom+xml" href="https://caplaoban.com/feed.xml"/>
+  <id>https://caplaoban.com/</id>
+  <updated>2026-11-30T00:00:00Z</updated>
+  <author><name>Cap Laoban</name></author>
+  <icon>https://caplaoban.com/assets/favicon-32.png</icon>
+  <entry>
+    <title>CITA · Cita Mineral Investindo: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/cita/"/>
+    <id>tag:caplaoban.com,2026:company/cita</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Боксит · вердикт: Наблюдать</summary>
+  </entry>
+  <entry>
+    <title>1378 · China Hongqiao: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/1378/"/>
+    <id>tag:caplaoban.com,2026:company/1378</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Алюминий · глинозём · вердикт: Наблюдать</summary>
+  </entry>
+  <entry>
+    <title>9988 · Alibaba Group: короткий разбор отчёта — III кв. 2026 (II кв. ФГ2027)</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/9988/2026-11-19/"/>
+    <id>tag:caplaoban.com,2026-11-19:brief/9988</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 (II кв. ФГ2027) · EBITA ×3,6, облако +53%, но 69% чистой прибыли — вне скорр. прибыли, в основном вложения · 32,6 млрд ¥ — скорр. EBITA, +260% г/г (июль–сент. 2024 — 40,6); 19,9 млрд ¥ — скорр. чистая прибыль, +92%; чистая прибыль по US GAAP — 64,4; +53% — выручка облака и вычислений, 61,0 млрд ¥; от внешних клиентов +64%</summary>
+  </entry>
+  <entry>
+    <title>KSPI · Kaspi.kz: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/kspi/2026-11-15/"/>
+    <id>tag:caplaoban.com,2026-11-15:brief/kspi</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль 281 млрд ₸ — близко к прогнозу; дивиденд ₸1 000 сохранён, рост оборота срезан · 281,0 млрд ₸ — чистая прибыль III кв., +1,1% г/г [А]; 278 → 281 — млрд ₸: наш прогноз от 06.11 → факт, отклонение +1,1% [Б]; ₸1 000 — дивиденд на ADS за III кв. (предложен советом), ≈68% прибыли квартала [Б]</summary>
+  </entry>
+  <entry>
+    <title>CITA · Cita Mineral Investindo: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/cita/2026-11-15/"/>
+    <id>tag:caplaoban.com,2026-11-15:brief/cita</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль +2%: выручка от боксита +76%, треть продаж — сторонним покупателям; доля WHW −19% · Rp383 млрд — прибыль акционеров III кв., +2% г/г; 9 мес. — 1 009, −50%; Rp186 млрд — доля в прибыли WHW III кв., −19% г/г; 48% прибыли квартала; Rp197 млрд — прибыль без доли WHW (условно «свой рудник»), +36% г/г [Б]</summary>
+  </entry>
+  <entry>
+    <title>KSPI · Kaspi.kz: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/kspi/"/>
+    <id>tag:caplaoban.com,2026:company/kspi</id>
+    <updated>2026-11-06T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Суперапп: платежи · маркетплейс · банк · вердикт: Держать</summary>
+  </entry>
+  <entry>
+    <title>HRUM · Harum Energy: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/hrum/2026-11-05/"/>
+    <id>tag:caplaoban.com,2026-11-05:brief/hrum</id>
+    <updated>2026-11-05T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль акционеров ×4,5 — на угле и руде; у никелевых заводов в III квартале операционный результат почти ноль · $34,2 млн — прибыль акционеров III кв., ×4,5 г/г (II кв. — 27,6); $96 млн — результат добычи (уголь + руда) III кв.; год назад — 26; $3,2 млн — результат никелевых заводов III кв.; за 1П — 160</summary>
+  </entry>
+  <entry>
+    <title>DKFT · Central Omega Resources: короткий разбор отчёта — I полугодие 2026 (последний отчёт)</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/dkft/2026-11-05/"/>
+    <id>tag:caplaoban.com,2026-11-05:brief/dkft</id>
+    <updated>2026-11-05T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>I полугодие 2026 (последний отчёт) · Рудник с чистыми деньгами, P/E 6,0 и дивидендом 9%, но квота руды на 2026 г. на 35% ниже, чем в 2025-м · 670 млрд Rp — прибыль акционеров за 12 мес. (1П2026: 406, +31% г/г); 6,0x / 2,60x — P/E за 12 мес. / P/B при Rp710; EV / (опер. прибыль + износ) ≈4,1x; 1 007 млрд Rp — чистые деньги 30.06 (деньги 660 + облигации 867 − кредиты 519)</summary>
+  </entry>
+  <entry>
+    <title>9988 · Alibaba Group: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/9988/"/>
+    <id>tag:caplaoban.com,2026:company/9988</id>
+    <updated>2026-11-04T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Электронная торговля · облако и ИИ · вердикт: Наблюдать</summary>
+  </entry>
+  <entry>
+    <title>9888 · Baidu: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/9888/"/>
+    <id>tag:caplaoban.com,2026:company/9888</id>
+    <updated>2026-11-04T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Поиск · ИИ-облако · роботакси · вердикт: Наблюдать · покупать под событие</summary>
+  </entry>
+  <entry>
+    <title>941 · China Mobile: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/941/"/>
+    <id>tag:caplaoban.com,2026:company/941</id>
+    <updated>2026-11-04T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Телеком · облако и ИИ · вердикт: Наблюдать · подушка, но дорогая</summary>
+  </entry>
+  <entry>
+    <title>1810 · Xiaomi: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/1810/"/>
+    <id>tag:caplaoban.com,2026:company/1810</id>
+    <updated>2026-11-04T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Смартфоны · умный дом · электромобили · вердикт: Не покупать</summary>
+  </entry>
+  <entry>
+    <title>ADMR · Alamtri Minerals Indonesia: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/admr/"/>
+    <id>tag:caplaoban.com,2026:company/admr</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Коксующийся уголь · алюминий · вердикт: Наблюдать</summary>
+  </entry>
+  <entry>
+    <title>WINS · Wintermar Offshore Marine: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/wins/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/wins</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль ×3,7 — на разовых доходах купленной FOS; операционная прибыль упала на 20% · $9,3 млн — прибыль акционеров III кв., ×3,7 г/г; ≈$3,5 млн — без прочих (разовых) доходов, +42% г/г [Б]; $4,6 млн — операционная прибыль III кв., −20% г/г</summary>
+  </entry>
+  <entry>
+    <title>TLKM · Telkom Indonesia: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/tlkm/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/tlkm</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Капвложения упали до 13% выручки, денежный поток платит дивиденд ~11%, а цену давит риск MSCI · Rp193 трлн — капитализация; 11,2x — P/E за последние 12 мес. (Rp17,23 трлн); 11,4% — доходность по дивиденду за 2025 год (Rp223,17)</summary>
+  </entry>
+  <entry>
+    <title>TINS · PT Timah (Persero) Tbk: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/tins/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/tins</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль ×4,7 — на цене олова и объёмах; разовый налог за 2021 г. её даже уменьшил · Rp1,41 трлн — прибыль акционеров III кв., ×4,7 г/г; ≈Rp1,60 трлн — без налога за 2021 г. и резерва DAK, без налогового эффекта [Б]; $51 637/т — олово LME, среднее за 9 мес., +58% г/г (пресс-релиз)</summary>
+  </entry>
+  <entry>
+    <title>NCKL · Harita Nickel (Trimegah Bangun Persada): короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/nckl/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/nckl</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Никель на дне цикла, а NCKL растит прибыль и платит дивиденды — рынок даёт за неё ~4x прибыли · Rp47 трлн — рыночная капитализация; 4,2x — P/E за последние 12 мес. (Rp11,19 трлн); 5,8% — доходность по последнему дивиденду (Rp42,64)</summary>
+  </entry>
+  <entry>
+    <title>LSIP · London Sumatra (Lonsum): короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/lsip/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/lsip</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Плантатор без долгов: деньги на счетах — 87% капитализации, а за сами плантации рынок почти не платит · Rp9,8 трлн — рыночная капитализация; Rp8,52 трлн — деньги на счетах, банковского долга нет (30.09.2026); 4,1x — P/E за последние 12 мес. (Rp2,39 трлн)</summary>
+  </entry>
+  <entry>
+    <title>ADMR · Alamtri Minerals Indonesia: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/admr/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/admr</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль удвоил новый алюминиевый завод; уголь подвела река, а электростанция — в аренде у своих · $143 млн — прибыль акционеров III кв., +125% г/г; 146 тыс. т — продано алюминия в III кв. (первый квартал продаж); 7,9x — P/E за 12 мес.</summary>
+  </entry>
+  <entry>
+    <title>9981 · Woer Heat-Shrinkable Material: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/9981/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/9981</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Продажи +30%, прибыль +18%, но маржа снова ниже, а чистые деньги за квартал −34% · 2,79 млрд ¥ — выручка III кв., +30% г/г; 311 млн ¥ — прибыль акционеров III кв., +18% г/г (на акцию +4,2%); 28,0% — валовая маржа III кв. (год назад — 31,4%)</summary>
+  </entry>
+  <entry>
+    <title>6690 · Haier Smart Home: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/6690/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/6690</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Без разовых статей прибыль III кв. −32%, поток квартала — 0,92 млрд ¥ против 6,35 · 4,68 млрд ¥ — прибыль акционеров III кв., −12% г/г; 3,52 млрд ¥ — без разовых статей, −32% г/г (порог тезиса — 4,15); 0,92 млрд ¥ — операционный поток III кв. (год назад 6,35)</summary>
+  </entry>
+  <entry>
+    <title>3898 · CRRC Times Electric: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/3898/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/3898</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Продажи +17%, прибыль +4%; поток ушёл в минус на платежах поставщикам, долг клиентов почти не изменился · +17% — выручка III кв. г/г (7,75 млрд ¥); 1,09 млрд ¥ — прибыль акционеров III кв., +4,2% г/г; −0,21 млрд ¥ — поток от операций за 9 мес. (год назад +2,12)</summary>
+  </entry>
+  <entry>
+    <title>2245 · Lygend Resources: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/2245/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/2245</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль III кв. выше прогноза компании, но на 62% ниже II кв.; деньги ушли в запасы · 0,58 млрд ¥ — прибыль акционерам III кв., −6% г/г (прогноз 0,41–0,51); 12,12 млрд ¥ — выручка III кв., +8% г/г; 15,2% — валовая маржа III кв. (III кв. 2025 — 17,4%, 1П 2026 — 25,4%)</summary>
+  </entry>
+  <entry>
+    <title>000651 · Gree Electric: короткий разбор отчёта — III кв. 2026</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/briefs/000651/2026-11-02/"/>
+    <id>tag:caplaoban.com,2026-11-02:brief/000651</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <category term="Короткий разбор"/>
+    <summary>III кв. 2026 · Прибыль III кв. −43%: маржа 22,7% вместо 28,3%; дивиденд 1,0 ¥ сохранили, выкуп ускорили · 4,00 млрд ¥ — прибыль акционеров III кв., −43% г/г; 22,7% — валовая маржа III кв. (год назад 28,3%); 24,1 млрд ¥ — поток от операций за 9 мес. при прибыли 17,4</summary>
+  </entry>
+  <entry>
+    <title>NCKL · Harita Nickel: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/nckl/"/>
+    <id>tag:caplaoban.com,2026:company/nckl</id>
+    <updated>2026-10-31T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Никель · HPAL · вердикт: Держать</summary>
+  </entry>
+  <entry>
+    <title>INDF · Indofood Sukses Makmur: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/indf/"/>
+    <id>tag:caplaoban.com,2026:company/indf</id>
+    <updated>2026-10-31T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Продукты · Indomie, мука, пальма · вердикт: Кандидат на покупку</summary>
+  </entry>
+  <entry>
+    <title>SIMP · Salim Ivomas Pratama: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/simp/"/>
+    <id>tag:caplaoban.com,2026:company/simp</id>
+    <updated>2026-10-30T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Пальмовое масло · плантации и Bimoli · вердикт: Наблюдать</summary>
+  </entry>
+  <entry>
+    <title>LSIP · London Sumatra (Lonsum): подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/lsip/"/>
+    <id>tag:caplaoban.com,2026:company/lsip</id>
+    <updated>2026-10-30T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Пальмовое масло · плантации · вердикт: Держать</summary>
+  </entry>
+  <entry>
+    <title>3898 · CRRC Times Electric: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/3898/"/>
+    <id>tag:caplaoban.com,2026:company/3898</id>
+    <updated>2026-10-26T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Ж/д электрооборудование · IGBT · вердикт: Кандидат на полный разбор</summary>
+  </entry>
+  <entry>
+    <title>BMRI · Bank Mandiri: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/bmri/"/>
+    <id>tag:caplaoban.com,2026:company/bmri</id>
+    <updated>2026-10-25T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Банки · госбанк · вердикт: Держать</summary>
+  </entry>
+  <entry>
+    <title>9981 · Woer Heat-Shrinkable Material: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/9981/"/>
+    <id>tag:caplaoban.com,2026:company/9981</id>
+    <updated>2026-10-25T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Термоусадка · кабели для ИИ · вердикт: Наблюдать</summary>
+  </entry>
+  <entry>
+    <title>6690 · Haier Smart Home: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/6690/"/>
+    <id>tag:caplaoban.com,2026:company/6690</id>
+    <updated>2026-10-25T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Бытовая техника · вердикт: Кандидат для дальнейшей проверки</summary>
+  </entry>
+  <entry>
+    <title>000651 · Gree Electric: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/000651/"/>
+    <id>tag:caplaoban.com,2026:company/000651</id>
+    <updated>2026-10-25T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Бытовая техника (кондиционеры) · вердикт: Кандидат</summary>
+  </entry>
+  <entry>
+    <title>2245 · Lygend Resources: подробный разбор</title>
+    <link rel="alternate" type="text/html" href="https://caplaoban.com/2245/"/>
+    <id>tag:caplaoban.com,2026:company/2245</id>
+    <updated>2026-10-24T00:00:00Z</updated>
+    <category term="Подробный разбор"/>
+    <summary>Никель · HPAL/RKEF · вердикт: Наблюдать</summary>
+  </entry>
+</feed>

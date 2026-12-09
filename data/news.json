@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "HRUM: В ноябрьском реестре Harum Energy доля PT Bara Sejahtera Abadi выросла с 0,092% до 50,092%, а доля PT Karunia Bara Perkasa снизилась с 79,792% до 29,793%, на 6,759 млрд акций у каждой стороны",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ Codex, документ прочитан целиком",
+    "tickers": [
+      "HRUM"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_HRUM_E009_9a0826f0-b804-4a4e-af30-7abe895eb976-20261209155424.pdf"
+  },
+  {
     "date": "2026-12-08",
     "title": "DKFT: На конец ноября PT Jinsheng Mining сохранила 65,7754% акций DKFT, а free float остался на уровне 30,43%",
     "src": "раскрытие на idx.co.id",
@@ -742,14 +752,5 @@
     "title": "Woer: H-акция в 2,6 раза ниже цены размещения и стоит примерно как термоусадка с сетями; кабели для ИИ растут, но маржа сжимается. Новый разбор",
     "src": "Cap Laoban",
     "url": "9981/"
-  },
-  {
-    "date": "2026-10-25",
-    "tickers": [
-      "3898"
-    ],
-    "title": "CRRC Times Electric: половина цены H-акции — деньги на счетах, премия A-акции 106%; прибыль даёт железная дорога, а не IGBT. Новый разбор",
-    "src": "Cap Laoban",
-    "url": "3898/"
   }
 ]

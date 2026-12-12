@@ -54,6 +54,10 @@ def check_branding():
         s = p.read_text(encoding="utf-8", errors="replace")
         if re.search(r"claude\.ai|anthropic\.com", s, re.I):
             err(f"{rel(p)}: в публичном файле есть ссылка на claude.ai/anthropic — на сайте её быть не должно")
+        # пометки «кто проверил/пересказал»; в ленте новостей — предупреждение, чтобы случайный заголовок не остановил робота
+        m = re.search(r"\b(?:пересказ\w*|проверка|проверен\w*|прочитан\w*|сверен\w*)(?::\s*|\s+)(?:с\s+)?Codex\b", s, re.I)
+        if m:
+            (warn if p.name.startswith("news") else err)(f"{rel(p)}: служебная пометка «{m[0]}» видна читателю — писать без названия инструмента")
 
 
 def load_json(p):

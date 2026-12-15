@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "update_mode": "Автоматически: утром (09:00 Бали) и после закрытия IDX — никель и алюминий LME, курс рупии, цены акций всех разборов (GitHub Actions). Вручную раз в неделю: сера, MHP, payable, руда, HMA.",
   "series": [
     {
@@ -113,9 +113,9 @@
     {
       "id": "px",
       "name": "Цена акции NCKL",
-      "value": 700,
+      "value": 695,
       "unit": "Rp",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "Yahoo Finance (NCKL.JK), закрытие",
       "url": "https://finance.yahoo.com/quote/NCKL.JK",
       "class": "В",

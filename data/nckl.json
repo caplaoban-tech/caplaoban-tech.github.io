@@ -4,8 +4,8 @@
   "exchange": "IDX",
   "updated": "2026-10-31",
   "price": {
-    "value": 695,
-    "date": "2026-12-15",
+    "value": 700,
+    "date": "2026-12-16",
     "currency": "IDR",
     "source": "Yahoo Finance (NCKL.JK), закрытие",
     "class": "В"
@@ -446,7 +446,7 @@
         "id": "fy25",
         "label": "Если сегодняшние цены навсегда",
         "spot": true,
-        "lme": 14940,
+        "lme": 14830,
         "co": 70,
         "s": 510,
         "hpm": 0,

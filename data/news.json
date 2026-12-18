@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "BMRI: Bank Mandiri утвердил промежуточные дивиденды за 2026 год в размере Rp129 на акцию, всего около Rp12 трлн",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "BMRI"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E019_ff8fa282-c803-47f4-b7ee-3ab4b568000d-20261218085149.pdf"
+  },
+  {
     "date": "2026-12-17",
     "title": "MBMA: Компания объявила о завершении программы обратного выкупа акций в условиях существенной рыночной волатильности",
     "src": "раскрытие на idx.co.id",
@@ -750,15 +760,5 @@
       "TAPG"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261028152218-65240-0/FinancialStatement-2026-III-TAPG.pdf"
-  },
-  {
-    "date": "2026-10-27",
-    "title": "SGRO (сосед LSIP) — III кв. 2026: прибыль акционерам Rp0,51 трлн (+52% к III кв. 2025); за 9М: Rp0,95 трлн (+9% к 9М 2025); денежный поток от операций за 9М: Rp1,38 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "LSIP",
-      "SGRO"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027163338-65017-0/FinancialStatement-2026-III-SGRO.pdf"
   }
 ]

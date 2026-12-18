@@ -20,6 +20,16 @@
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027225243-64928-0/FinancialStatement-2026-III-ANTM.pdf"
   },
   {
+    "date": "2026-10-27",
+    "title": "SGRO (сосед LSIP) — III кв. 2026: прибыль акционерам Rp0,51 трлн (+52% к III кв. 2025); за 9М: Rp0,95 трлн (+9% к 9М 2025); денежный поток от операций за 9М: Rp1,38 трлн",
+    "src": "отчёт на idx.co.id",
+    "tickers": [
+      "LSIP",
+      "SGRO"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027163338-65017-0/FinancialStatement-2026-III-SGRO.pdf"
+  },
+  {
     "date": "2026-10-26",
     "tickers": [
       "3898"

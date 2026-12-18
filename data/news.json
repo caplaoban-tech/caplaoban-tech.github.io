@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "MBMA: Компания объявила о завершении программы обратного выкупа акций в условиях существенной рыночной волатильности",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "MBMA"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MBMA_E019_2726ab08-7c76-4e0e-abda-f0f6e53bc831-20261217204226.pdf"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "TLKM: Две дочерние компании Telkom подписали условные договоры продажи трёх отелей в Бандунге и Макассаре государственной PT Hotel Indonesia Natour",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан частично",
+    "tickers": [
+      "TLKM"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TLKM_E025A_c3bc7363-54ca-44af-88b0-a0bc14a8b611-20261217224742.pdf"
+  },
+  {
     "date": "2026-12-16",
     "title": "DKFT: IDX запросила объяснения по расхождениям в отчётах о контролирующих акционерах и числе инвесторов с идентификатором SID за сентябрь–ноябрь",
     "src": "раскрытие на idx.co.id",
@@ -740,25 +760,5 @@
       "SGRO"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027163338-65017-0/FinancialStatement-2026-III-SGRO.pdf"
-  },
-  {
-    "date": "2026-10-27",
-    "title": "AALI (сосед LSIP) — III кв. 2026: прибыль акционерам Rp0,81 трлн (+119% к III кв. 2025); за 9М: Rp1,91 трлн (+78% к 9М 2025); денежный поток от операций за 9М: Rp4,18 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "LSIP",
-      "AALI"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027200626-64754-0/FinancialStatement-2026-III-AALI.pdf"
-  },
-  {
-    "date": "2026-10-27",
-    "title": "ANTM (сосед NCKL) — III кв. 2026: прибыль акционерам Rp2,45 трлн (+92% к III кв. 2025); за 9М: Rp8,84 трлн (+48% к 9М 2025); денежный поток от операций за 9М: Rp5,06 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "NCKL",
-      "ANTM"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027225243-64928-0/FinancialStatement-2026-III-ANTM.pdf"
   }
 ]

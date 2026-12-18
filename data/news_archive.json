@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-10-27",
+    "title": "AALI (сосед LSIP) — III кв. 2026: прибыль акционерам Rp0,81 трлн (+119% к III кв. 2025); за 9М: Rp1,91 трлн (+78% к 9М 2025); денежный поток от операций за 9М: Rp4,18 трлн",
+    "src": "отчёт на idx.co.id",
+    "tickers": [
+      "LSIP",
+      "AALI"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027200626-64754-0/FinancialStatement-2026-III-AALI.pdf"
+  },
+  {
+    "date": "2026-10-27",
+    "title": "ANTM (сосед NCKL) — III кв. 2026: прибыль акционерам Rp2,45 трлн (+92% к III кв. 2025); за 9М: Rp8,84 трлн (+48% к 9М 2025); денежный поток от операций за 9М: Rp5,06 трлн",
+    "src": "отчёт на idx.co.id",
+    "tickers": [
+      "NCKL",
+      "ANTM"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261027225243-64928-0/FinancialStatement-2026-III-ANTM.pdf"
+  },
+  {
     "date": "2026-10-26",
     "tickers": [
       "3898"

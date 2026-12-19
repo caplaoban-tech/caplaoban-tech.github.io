@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Что ждём: сроки и события по компаниям — Cap Laoban</title>
+<meta name="description" content="Календарь ближайших отчётов, дивидендов, решений и порогов из всех разборов сайта — по месяцам, со ссылкой на разбор.">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=19">
+<style>
+  .cal-head p{margin:0;max-width:65ch}
+  .cal-n{font-family:var(--mono);font-size:13px;font-weight:400;margin-left:4px}
+  .cal-m h2,.cal-x h2{margin:0}
+  .ev{grid-template-columns:minmax(0,1fr)!important;gap:6px!important;padding-top:12px;border-top:1px solid var(--line)}
+  .cal-m .list,.cal-x .list{gap:12px}
+  .cal-m .ev:first-child,.cal-x .ev:first-child{border-top:0;padding-top:0}
+  .ev-when{justify-self:start;white-space:normal;text-align:left;font-family:var(--mono);font-weight:600}
+  .ev-body{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .ev-body p{margin:0;max-width:72ch;line-height:1.5;overflow-wrap:anywhere}
+  .ev-co{font-weight:600;text-decoration:none;color:var(--ink);align-self:start}
+  .ev-co .num{color:var(--red-ink,var(--red))}
+  .ev-co:hover{text-decoration:underline;text-underline-offset:3px}
+  .cal-x summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+  .cal-x summary::-webkit-details-marker{display:none}
+  .cal-x summary::after{content:"+";margin-left:auto;font:600 20px/1 var(--mono);color:var(--muted)}
+  .cal-x[open] summary::after{content:"−"}
+  .cal-x summary:focus-visible,.ev-co:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+  @media (min-width:720px){
+    .ev{grid-template-columns:150px minmax(0,1fr)!important;gap:16px!important}
+    .ev-when{justify-self:stretch;justify-content:center}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="">Cap Laoban</a>
+    <nav class="nav"><a href="/#companies">Компании</a><a href="/own/">Владельцы</a><a href="#how">Как читать</a></nav>
+  </header>
+
+  <main class="stack">
+    <section class="stack cal-head" style="padding-block:4px 2px">
+      <h1>Что ждём по компаниям</h1>
+      <p id="cal-sum" class="muted" aria-live="polite">Загружаю сроки из разборов…</p>
+    </section>
+
+    <div class="stack" id="cal"></div>
+
+    <section class="panel" id="how" aria-label="Как читать">
+      <h2>Как читать</h2>
+      <ul class="list">
+        <li><span class="dot" style="background:var(--ore)"></span><span>Сроки и пороги собраны из блоков «Что ждём» в разборах компаний и показаны дословно — так, как записаны <b>на дату разбора</b> (она под каждой строкой). Цифры здесь не пересчитываются; актуальная оценка — на странице компании.</span></li>
+        <li><span class="dot" style="background:var(--ore)"></span><span>Событие с окном («март–апрель 2027») стоит в месяце начала; если окно уже открыто — в текущем месяце. Срок «до …» стоит в месяце, когда он истекает.</span></li>
+        <li><span class="dot" style="background:var(--ore)"></span><span>Прошедшие сроки и события с пометкой «вышло» скрыты. Ежедневные наблюдения и условия отмены тезиса — в свёрнутых блоках внизу.</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bot">
+    <span>Cap Laoban Investments. Материалы — аналитика и личное мнение автора, не индивидуальная инвестиционная рекомендация.</span>
+    <span>Метки: [А] — из отчётности, [Б] — расчёт, [В] — внешний источник.</span>
+  </footer>
+</div>
+<script src="/assets/calendar.js?v=1"></script>
+</body>
+</html>

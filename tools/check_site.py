@@ -221,6 +221,43 @@ def check_data(fix):
         cp.write_text("[\n" + ",\n".join("  " + json.dumps(c, ensure_ascii=False) for c in lst) + "\n]\n", encoding="utf-8")
         print("data/companies.json синхронизирован с данными компаний")
     check_feed(fix)
+    check_news_urls()
+
+
+def check_news_urls():
+    """Ссылки ленты новостей открываются и с главной, и со страниц /briefs/<тикер>/ — свои страницы только от корня (/cita/)."""
+    from urllib.parse import unquote
+    for name in ("news.json", "news_archive.json"):
+        f = ROOT / "data" / name
+        if not f.exists():
+            continue
+        try:
+            xs = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            err(f"data/{name}: JSON не читается — {e}"); continue
+        if not isinstance(xs, list):
+            err(f"data/{name}: ожидается список записей"); continue
+        for n in xs:
+            if not isinstance(n, dict):
+                err(f"data/{name}: запись не объект: {n!r}"); continue
+            u = n.get("url")
+            if u is None or u == "":
+                continue
+            where = f"data/{name}: {n.get('date')}"
+            if not isinstance(u, str):
+                err(f"{where} ссылка не строка: {u!r}"); continue
+            if re.match(r"^https?://[a-z0-9]", u, re.I):
+                continue
+            if re.match(r"^[a-z][a-z0-9+.-]*:|//", u, re.I):
+                err(f"{where} ссылка «{u}» — неподдерживаемый адрес"); continue
+            if ".." in u.split("?")[0].split("#")[0].split("/"):
+                err(f"{where} ссылка «{u}» с «..» — писать прямой путь от корня"); continue
+            if not u.startswith("/"):
+                err(f"{where} ссылка «{u}» относительная — на страницах разборов ведёт в 404, писать от корня: /{u}"); continue
+            path = unquote(u.split("#")[0].split("?")[0])
+            t = ROOT / path.lstrip("/")
+            if not (t / "index.html" if path.endswith("/") or t.is_dir() else t).exists():
+                err(f"{where} ссылка {u} ведёт на несуществующую страницу")
 
 
 def check_feed(fix):

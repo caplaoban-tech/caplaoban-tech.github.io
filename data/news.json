@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "TLKM: Дочерняя компания Telkomsigma завершила продажу всей своей 70%-ной доли в разработчике банковского ПО PT Collega Inti Pratama за Rp304,9 млрд",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "TLKM"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TLKM_E019_2b2d7ebb-4b60-412e-b666-950e117e23b1-20261221180205.pdf"
+  },
+  {
     "date": "2026-12-18",
     "title": "BMRI: Bank Mandiri утвердил промежуточные дивиденды за 2026 год в размере Rp129 на акцию, всего около Rp12 трлн",
     "src": "раскрытие на idx.co.id",
@@ -750,15 +760,5 @@
       "ISAT"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261028114253-64647-0/FinancialStatement-2026-III-ISAT.pdf"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "TAPG (сосед LSIP) — III кв. 2026: прибыль акционерам Rp1,47 трлн (+49% к III кв. 2025); за 9М: Rp3,51 трлн (+31% к 9М 2025); денежный поток от операций за 9М: Rp2,95 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "LSIP",
-      "TAPG"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261028152218-65240-0/FinancialStatement-2026-III-TAPG.pdf"
   }
 ]

@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-21",
+    "title": "UNVR: Unilever Indonesia вынесет на внеочередное собрание акционеров продажу продовольственного бизнеса компании PT McCormick Foods Indonesia, за исключением Buavita, Lipton Ready-to-Drink и ряда других активов",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "UNVR"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_UNVR_E002_e81c93e9-19dd-4026-a06f-6e582d16b996-20261221192936.pdf"
+  },
+  {
+    "date": "2026-12-21",
     "title": "TLKM: Дочерняя компания Telkomsigma завершила продажу всей своей 70%-ной доли в разработчике банковского ПО PT Collega Inti Pratama за Rp304,9 млрд",
     "src": "раскрытие на idx.co.id",
     "check": "пересказ, документ прочитан целиком",
@@ -750,15 +760,5 @@
       "IFSH"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261029184931-64874-0/FinancialStatement-2026-III-IFSH.pdf"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "ISAT (сосед TLKM) — III кв. 2026: прибыль акционерам Rp0,61 трлн (−51% к III кв. 2025); за 9М: Rp4,92 трлн (+37% к 9М 2025); денежный поток от операций за 9М: Rp14,19 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "TLKM",
-      "ISAT"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261028114253-64647-0/FinancialStatement-2026-III-ISAT.pdf"
   }
 ]

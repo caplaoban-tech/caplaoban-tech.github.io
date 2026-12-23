@@ -252,3 +252,13 @@ table.mk td:nth-child(4){white-space:normal;min-width:160px;font-size:12px}
 .related .rn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .related .chip{max-width:11em;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:480px){.related li a{grid-template-columns:4.2em minmax(0,1fr)}.related .chip{grid-column:2;justify-self:start;max-width:100%;white-space:normal;overflow:visible}}
+/* «Отчёты по кварталам» (assets/qlast.js) */
+.qlast ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.qlast li+li{border-top:1px solid var(--line)}
+.qlast li a{display:flex;flex-direction:column;gap:4px;padding:10px 2px;color:var(--ink)}
+.qlast li a:hover{text-decoration:none}
+.qlast li a:hover .qt{text-decoration:underline}
+.qlast .qt{line-height:1.4}
+.qlast>p{margin:0}
+.qlast .qt:empty{display:none}
+.qlast li>.note{padding:10px 2px}

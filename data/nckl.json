@@ -3,6 +3,7 @@
   "name": "Trimegah Bangun Persada (Harita Nickel)",
   "exchange": "IDX",
   "updated": "2026-12-23",
+  "quarters_page": "q/",
   "price": {
     "value": 660,
     "date": "2026-12-23",

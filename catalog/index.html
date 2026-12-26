@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Все компании одной таблицей: вердикт, дата разбора, последний отчёт — Cap Laoban</title>
+<meta name="description" content="Каталог всех компаний сайта: вердикт разбора, когда он сделан, какой отчёт вышел последним и не новее ли он разбора. Фильтр по теме и сортировка.">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20">
+<style>
+  .cat-head p{margin:0;max-width:65ch}
+  .cat-sort{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:13px;color:var(--muted)}
+  .cat-sort button{font:600 13px/1 var(--body);padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer}
+  .cat-sort button:hover{border-color:var(--red);color:var(--ink)}
+  .cat-sort button[aria-pressed="true"]{border-color:var(--ink);color:var(--ink)}
+  .cat-sort button:focus-visible,.cat th button:focus-visible,.cat a:focus-visible,.tab:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .cat-tabs{flex-wrap:wrap;overflow:visible;gap:6px}
+  .cat-tabs .tab{font-size:13px;padding:6px 11px}
+  .cat{font-size:14px}
+  .cat th,.cat td{text-align:left;vertical-align:top;white-space:normal}
+  .cat th button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+  .cat th[aria-sort] button{color:var(--ink)}
+  .cat th[aria-sort="descending"] button::after{content:" ↓"}
+  .cat th[aria-sort="ascending"] button::after{content:" ↑"}
+  .cat-co{display:inline-flex;align-items:baseline;gap:8px;color:var(--ink);font-weight:600}
+  .cat-co .tk{font-family:var(--mono);font-size:12px;background:var(--red-soft);color:var(--red-ink);border-radius:6px;padding:3px 6px}
+  .cat-co .tk.soon{background:none;border:1px dashed var(--line);color:var(--muted)}
+  a.cat-co:hover .nm{text-decoration:underline;text-underline-offset:3px}
+  .cat-sub{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+  .cat-lbl{display:none}
+  .c-v .chip{white-space:normal}
+  .c-l{font-size:13px;line-height:1.7}
+  .c-l a{white-space:nowrap}
+  @media (min-width:720px){.c-l a{display:block}.c-l span[aria-hidden]{display:none}}
+  .c-d .num,.c-r .num{font-size:13px}
+  @media (max-width:719px){
+    .cat thead{display:none}
+    .cat,.cat tbody,.cat tr,.cat td{display:block}
+    .cat tr{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+    .cat td{border:0;padding:0}
+    .cat .c-co,.cat .c-v,.cat .c-l{grid-column:1/3}
+    .cat-lbl{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+    .c-r .chip{margin-top:4px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="">Cap Laoban</a>
+    <nav class="nav"><a href="/#briefs">Разборы</a><a href="/calendar/">Что ждём</a><a href="/own/">Владельцы</a></nav>
+  </header>
+
+  <main class="stack">
+    <section class="stack cat-head" style="padding-block:4px 2px">
+      <h1>Все компании одной таблицей</h1>
+      <p class="muted">Вердикт разбора, когда он сделан и какой отчёт компания выпустила последним. Если отчёт новее разбора, вывод стоит перечитать с поправкой на свежие цифры.</p>
+    </section>
+
+    <section class="panel stack" aria-label="Каталог компаний">
+      <nav class="tabs cat-tabs" id="cat-tabs" aria-label="Тема"></nav>
+      <div class="cat-sort" role="group" aria-label="Сортировка">
+        <span>Сначала:</span>
+        <button type="button" data-sort="date" aria-pressed="true">свежие разборы</button>
+        <button type="button" data-sort="report" aria-pressed="false">свежие отчёты</button>
+        <button type="button" data-sort="verdict" aria-pressed="false">по вердикту</button>
+        <button type="button" data-sort="ticker" aria-pressed="false">по тикеру</button>
+      </div>
+      <p id="cat-sum" class="note" aria-live="polite">Загружаю список компаний…</p>
+      <div class="tbl">
+        <table class="cat" role="table">
+          <thead role="rowgroup"><tr role="row">
+            <th role="columnheader" scope="col"><button type="button" data-sort="ticker">Компания</button></th>
+            <th role="columnheader" scope="col"><button type="button" data-sort="verdict">Вердикт</button></th>
+            <th role="columnheader" scope="col" aria-sort="descending"><button type="button" data-sort="date">Разбор</button></th>
+            <th role="columnheader" scope="col"><button type="button" data-sort="report">Последний отчёт</button></th>
+            <th role="columnheader" scope="col">Страницы</th>
+          </tr></thead>
+          <tbody id="cat-body" role="rowgroup"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="how" aria-label="Как читать">
+      <h2>Как читать</h2>
+      <ul class="list">
+        <li><span class="dot" style="background:var(--ore)"></span><span>Вердикт и дата — из подробного разбора компании, дословно. Цифры оценки здесь не повторяются: справедливая цена и её разложение — на странице компании.</span></li>
+        <li><span class="dot" style="background:var(--ore)"></span><span>«Последний отчёт» — квартальная отчётность, которую мы отслеживаем по биржевым раскрытиям; «не отслеживается» — для этой бумаги свежесть отчёта пока не собирается.</span></li>
+        <li><span class="dot" style="background:var(--ore)"></span><span>Сортировка «по вердикту»: сначала вердикты с зелёной пометкой, затем с жёлтой, затем с красной (цвет — из разбора: одно и то же «держать» бывает зелёным и жёлтым), в конце — компании без подробного разбора; внутри группы — по алфавиту.</span></li>
+        <li><span class="dot" style="background:var(--ore)"></span><span>«Кварталы» — страница «прогноз против факта»: что мы ждали от квартала и что вышло. Сроки ближайших событий — в разделе <a href="/calendar/">«Что ждём»</a>.</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bot">
+    <span>Cap Laoban Investments. Материалы — аналитика и личное мнение автора, не индивидуальная инвестиционная рекомендация.</span>
+    <span>Метки: [А] — из отчётности, [Б] — расчёт, [В] — внешний источник.</span>
+  </footer>
+</div>
+<script src="/assets/catalog.js?v=1"></script>
+</body>
+</html>

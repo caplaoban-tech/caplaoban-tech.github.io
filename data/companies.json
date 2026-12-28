@@ -10,6 +10,16 @@
     "url": "nckl/"
   },
   {
+    "ticker": "MBMA",
+    "name": "Merdeka Battery Materials",
+    "sector": "Никель · руда, NPI, кислота",
+    "price": 384,
+    "verdict": "Наблюдать · дорого",
+    "tone": "warn",
+    "updated": "2026-12-28",
+    "url": "mbma/"
+  },
+  {
     "ticker": "LSIP",
     "name": "London Sumatra (Lonsum)",
     "sector": "Пальмовое масло · плантации",

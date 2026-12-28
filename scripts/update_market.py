@@ -168,17 +168,21 @@ def update_company_prices():
 # Сера, кобальт, алюминий/глинозём SHFE, цена боксита — вручную (нет бесплатного источника без входа или это договор).
 AUTO_INPUTS = {("2245", "lme"): "lme", ("2245", "fx"): "USDCNY=X", ("1378", "fx"): "USDCNY=X",
                ("3898", "fx"): "HKDCNY=X", ("6690", "fx"): "HKDCNY=X", ("9981", "fx"): "HKDCNY=X",
-               ("BMRI", "bris"): "BRIS.JK", ("CITA", "fx"): "fx",
+               ("BMRI", "bris"): "BRIS.JK", ("CITA", "fx"): "fx", ("MBMA", "fx"): "fx",
                ("ADMR", "lme"): "lme_al"}
 
 
-def shift_bases(val, iid, delta):
+def shift_bases(val, iid, delta, old=None):
     """Потоки хранят base при текущих входах (now): страница считает base + sens × (вход − now).
     Меняя now, сдвигаем base на sens × Δ — иначе «Сейчас» и сценарии считались бы от старой цены."""
     for s in val.get("streams", []):
         k = (s.get("sens") or {}).get(iid)
         if k:
             s["base"] = round(s["base"] + k * delta, 6)
+        if old and s.get("scale_input") == iid:   # валютная часть: страница умножает её на вход ÷ now, поэтому пересчитываем base и sens
+            m = (old + delta) / old
+            s["base"] = round(s["base"] * m, 6)
+            s["sens"] = {i: round(v * m, 12) for i, v in (s.get("sens") or {}).items()}
 
 
 def update_model_inputs(got):
@@ -208,7 +212,7 @@ def update_model_inputs(got):
             print(f"вход {t}.{iid}={v} вне ползунка — не трогаю", file=sys.stderr); continue
         if inp.get("now") == v and inp.get("date") == date:
             continue
-        shift_bases(d["valuation"], iid, v - inp["now"])
+        shift_bases(d["valuation"], iid, v - inp["now"], inp["now"])
         inp.update({"now": v, "date": date, "source": source, "url": url})
         save(f, d)
         print("вход", t, iid, v, date)

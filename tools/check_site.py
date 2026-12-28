@@ -112,6 +112,8 @@ def check_company(p, d):
                 err(f"{name}: часть «{s.get('name')}»: чувствительность к неизвестному входу {k}")
         if s.get("haircut_input") and s["haircut_input"] not in ids:
             err(f"{name}: часть «{s.get('name')}»: haircut_input {s['haircut_input']} не найден")
+        if s.get("scale_input") and s["scale_input"] not in ids:
+            err(f"{name}: часть «{s.get('name')}»: scale_input {s['scale_input']} не найден")
     if "cf" in kinds and not V.get("yield_input"):
         err(f"{name}: есть денежные потоки (kind=cf), но не задан yield_input")
     scen = {"now"} | {s["id"] for s in V.get("scenarios", [])}

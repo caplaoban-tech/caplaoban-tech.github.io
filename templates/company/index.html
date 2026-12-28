@@ -153,7 +153,8 @@ function render(D) {
     const parts = V.streams.map(s => {
       let amt = s.base;
       for (const k in (s.sens || {})) amt += s.sens[k] * (x[k] - now[k]);
-      const mult = s.kind === "cf" ? 1 / y : 1;
+      if (s.scale_input) amt *= x[s.scale_input] / now[s.scale_input];  // часть в валюте: пересчёт по курсу без перекрёстной ошибки
+      const mult = s.kind === "cf" ? (s.annuity_years ? (1 - Math.pow(1 + y, -s.annuity_years)) / y : 1 / y) : 1;
       const hc = s.haircut_input ? x[s.haircut_input] / 100 : 1;
       return { s, amt, value: amt * mult * hc };
     });
@@ -202,7 +203,7 @@ function render(D) {
     last = r.ps;
     const row = (n, v, extra = "") => `<tr${extra}><td>${n}</td><td class="num">${v >= 0 ? "" : "−"}${fmt(Math.abs(v), 2)}</td></tr>`;
     $("wf").innerHTML = `<tr><th>Часть</th><th>${esc(unitLbl)}</th></tr>` +
-      r.parts.map(p => row(esc(p.s.name) + (p.s.kind === "cf" ? ` <span class="muted">(поток ${fmt(p.amt, 2)} ÷ ${fmtIn(byId[V.yield_input], x[V.yield_input])}${p.s.haircut_input ? " × " + fmtIn(byId[p.s.haircut_input], x[p.s.haircut_input]) : ""})</span>` : ""), p.value)).join("") +
+      r.parts.map(p => row(esc(p.s.name) + (p.s.kind === "cf" ? ` <span class="muted">(поток ${fmt(p.amt, 2)} ${p.s.annuity_years ? `на ${p.s.annuity_years} лет при` : "÷"} ${fmtIn(byId[V.yield_input], x[V.yield_input])}${p.s.haircut_input ? " × " + fmtIn(byId[p.s.haircut_input], x[p.s.haircut_input]) : ""})</span>` : ""), p.value)).join("") +
       r.adj.map(a => row(esc(a.a.name), a.value)).join("") +
       row("Итого стоимость", r.total, ' class="tot"') +
       `<tr><td>На акцию (${fmt(V.shares_m)} млн акций)</td><td class="num">${fmt(r.ps)} ${esc(cur)}</td></tr>`;

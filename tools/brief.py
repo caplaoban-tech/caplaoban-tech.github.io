@@ -94,8 +94,12 @@ def page(c, depth):
         items = "".join(f"<li>{it}</li>" for it in s["items"])       # items могут содержать <b> — пишем сами
         secs += f'<section class="panel{" risk" if s.get("tone") == "risk" else ""}"><h2>{E(s["title"])}</h2><{tag}>{items}</{tag}></section>'
     kpi = "".join(f'<div class="kpi"><b class="num">{E(NB(v))}</b><span>{E(NB(k))}</span></div>' for v, k in c["kpis"])
-    links = (f'<a href="{E(c["page"])}">Подробный разбор и калькулятор оценки</a>' if c.get("page") else "") + \
-            (f' · <a href="{E(c["en"])}">English version</a>' if c.get("en") else "")
+    slug = c["ticker"].lower()
+    qpage = f"/{slug}/q/" if (ROOT / slug / "q" / "index.html").exists() else ""     # страница «прогноз против факта»
+    links = " · ".join(x for x in (
+        f'<a href="{E(c["page"])}">Подробный разбор и калькулятор оценки</a>' if c.get("page") else "",
+        f'<a href="{E(qpage)}">Кварталы: прогноз против факта</a>' if qpage else "",
+        f'<a href="{E(c["en"])}">English version</a>' if c.get("en") else "") if x)
     desc = E(c.get("card") or c["title"])
     return f"""<!doctype html>
 <html lang="ru">
@@ -116,7 +120,7 @@ def page(c, depth):
 <div class="wrap narrow">
   <header class="top">
     <a class="brand" href="/"><img src="/assets/mark.svg" alt="">Cap Laoban</a>
-    <nav class="nav">{back}<a href="/">Все разборы</a>{f'<a href="{E(c["page"])}">Подробно</a>' if c.get("page") else ""}<a href="#news">Новости</a></nav>
+    <nav class="nav">{back}<a href="/">Все разборы</a>{f'<a href="{E(c["page"])}">Подробно</a>' if c.get("page") else ""}{f'<a href="{E(qpage)}">Кварталы</a>' if qpage else ""}<a href="#news">Новости</a></nav>
   </header>
   <main class="stack brief">
     <section class="stack" style="padding-block:8px 0">

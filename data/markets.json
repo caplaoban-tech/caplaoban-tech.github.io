@@ -5,9 +5,9 @@
     {
       "id": "lme",
       "name": "Никель LME, 3 месяца",
-      "value": 14740,
+      "value": 14805,
       "unit": "US$/т",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "LME cash settlement через westmetall.com",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Ni_cash",
       "class": "В",
@@ -101,9 +101,9 @@
     {
       "id": "fx",
       "name": "Курс рупии (JISDOR)",
-      "value": 18442,
+      "value": 18458,
       "unit": "Rp за US$",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "source": "Bank Indonesia, JISDOR",
       "url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
       "class": "А",

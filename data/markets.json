@@ -101,7 +101,7 @@
     {
       "id": "fx",
       "name": "Курс рупии (JISDOR)",
-      "value": 18479,
+      "value": 18458,
       "unit": "Rp за US$",
       "date": "2026-12-29",
       "source": "Yahoo Finance (IDR=X), рыночный курс",
@@ -113,7 +113,7 @@
     {
       "id": "px",
       "name": "Цена акции NCKL",
-      "value": 635,
+      "value": 630,
       "unit": "Rp",
       "date": "2026-12-29",
       "source": "Yahoo Finance (NCKL.JK), закрытие",

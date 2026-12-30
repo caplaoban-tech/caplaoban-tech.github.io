@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "update_mode": "Автоматически: утром (09:00 Бали) и после закрытия IDX — никель и алюминий LME, курс рупии, цены акций всех разборов (GitHub Actions). Вручную раз в неделю: сера, MHP, payable, руда, HMA.",
   "series": [
     {
       "id": "lme",
       "name": "Никель LME, 3 месяца",
-      "value": 14805,
+      "value": 14625,
       "unit": "US$/т",
-      "date": "2026-12-24",
+      "date": "2026-12-29",
       "source": "LME cash settlement через westmetall.com",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Ni_cash",
       "class": "В",
@@ -101,9 +101,9 @@
     {
       "id": "fx",
       "name": "Курс рупии (JISDOR)",
-      "value": 18458,
+      "value": 18490,
       "unit": "Rp за US$",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "Yahoo Finance (IDR=X), рыночный курс",
       "url": "https://finance.yahoo.com/quote/IDR=X",
       "class": "В",
@@ -113,9 +113,9 @@
     {
       "id": "px",
       "name": "Цена акции NCKL",
-      "value": 630,
+      "value": 620,
       "unit": "Rp",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "Yahoo Finance (NCKL.JK), закрытие",
       "url": "https://finance.yahoo.com/quote/NCKL.JK",
       "class": "В",

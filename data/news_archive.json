@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-10-29",
+    "title": "Lygend (2245) — III кв. 2026: прибыль акционерам ¥581 млн (−6% к III кв. 2025, −62% ко II кв.); валовая маржа 15% против 25% в 1П; запасы выросли вдвое (KPS на полной мощности + закупки сырья), денежный поток от операций за квартал −¥747 млн",
+    "src": "отчёт на cninfo.com.cn",
+    "tickers": [
+      "2245",
+      "NCKL"
+    ],
+    "url": "http://static.cninfo.com.cn/finalpage/2026-10-30/1225645014.PDF"
+  },
+  {
+    "date": "2026-10-29",
+    "title": "NICL (сосед NCKL) — III кв. 2026: прибыль акционерам Rp67 млрд (+55% к III кв. 2025); за 9М: Rp0,19 трлн (−53% к 9М 2025); денежный поток от операций за 9М: Rp0,19 трлн",
+    "src": "отчёт на idx.co.id",
+    "tickers": [
+      "NCKL",
+      "NICL"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261029134741-65199-0/FinancialStatement-2026-III-NICL.pdf"
+  },
+  {
+    "date": "2026-10-29",
+    "title": "IFSH (сосед NCKL) — III кв. 2026: прибыль акционерам −Rp41 млрд (был плюс к III кв. 2025); за 9М: −Rp2 млрд (был плюс к 9М 2025); денежный поток от операций за 9М: Rp0,28 трлн",
+    "src": "отчёт на idx.co.id",
+    "tickers": [
+      "NCKL",
+      "IFSH"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261029184931-64874-0/FinancialStatement-2026-III-IFSH.pdf"
+  },
+  {
     "date": "2026-10-28",
     "title": "TAPG (сосед LSIP) — III кв. 2026: прибыль акционерам Rp1,47 трлн (+49% к III кв. 2025); за 9М: Rp3,51 трлн (+31% к 9М 2025); денежный поток от операций за 9М: Rp2,95 трлн",
     "src": "отчёт на idx.co.id",

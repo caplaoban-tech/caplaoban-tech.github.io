@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "MBMA: MBMA заключила договор займа на US$100 млн с PT Merdeka Copper Gold Tbk, которая косвенно владеет 50,04% акций MBMA",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан частично",
+    "tickers": [
+      "MBMA"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MBMA_E025A_180c9b66-1d0c-40bf-99b1-f441a6a2d2a8-20261230203001.pdf"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "TLKM: Дочерние компании Telkom Indonesia, PT Multimedia Nusantara и PT Metra Digital Investama, продали 100% PT Metra TV (Mediacast) за Rp155 млрд контролирующему акционеру Telkom, PT Danantara Asset Management",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан частично",
+    "tickers": [
+      "TLKM"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TLKM_E025A_b1db5fa0-1e9d-4e9c-b926-67b0f103d3d2-20261230205404.pdf"
+  },
+  {
     "date": "2026-12-28",
     "title": "MBMA: прибыль выросла за счёт руды, но NCKL при той же капитализации зарабатывает вчетверо больше",
     "src": "Cap Laoban",
@@ -740,35 +760,5 @@
       "BMRI"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/5293c1c7af_9330a5f63a.pdf"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "Lygend (2245) — III кв. 2026: прибыль акционерам ¥581 млн (−6% к III кв. 2025, −62% ко II кв.); валовая маржа 15% против 25% в 1П; запасы выросли вдвое (KPS на полной мощности + закупки сырья), денежный поток от операций за квартал −¥747 млн",
-    "src": "отчёт на cninfo.com.cn",
-    "tickers": [
-      "2245",
-      "NCKL"
-    ],
-    "url": "http://static.cninfo.com.cn/finalpage/2026-10-30/1225645014.PDF"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "NICL (сосед NCKL) — III кв. 2026: прибыль акционерам Rp67 млрд (+55% к III кв. 2025); за 9М: Rp0,19 трлн (−53% к 9М 2025); денежный поток от операций за 9М: Rp0,19 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "NCKL",
-      "NICL"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261029134741-65199-0/FinancialStatement-2026-III-NICL.pdf"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "IFSH (сосед NCKL) — III кв. 2026: прибыль акционерам −Rp41 млрд (был плюс к III кв. 2025); за 9М: −Rp2 млрд (был плюс к 9М 2025); денежный поток от операций за 9М: Rp0,28 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "NCKL",
-      "IFSH"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261029184931-64874-0/FinancialStatement-2026-III-IFSH.pdf"
   }
 ]

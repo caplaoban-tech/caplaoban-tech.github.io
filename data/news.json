@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "WINS: Wintermar Offshore Marine учредила PT Digitech Innovation Systems с прямой долей 99%",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "WINS"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WINS_E019_2a5bc609-18f7-446b-a100-61c62811a817-20261231122810.pdf"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "INDF: Indofood Sukses Makmur завершила обратный выкуп в рамках режима OJK для существенно волатильного рынка и выкупила 2 165 700 акций",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "INDF"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_INDF_E019_6bdebc80-14e9-4afb-963f-a1d89dee0cfc-20261231141228.pdf"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "LSIP: London Sumatra Indonesia завершила обратный выкуп в рамках режима OJK для существенно волатильного рынка и выкупила 1 303 000 акций",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "LSIP"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_LSIP_E019_294f2a86-dc2a-47d5-9792-75936695d10d-20261231144539.pdf"
+  },
+  {
     "date": "2026-12-30",
     "title": "MBMA: MBMA заключила договор займа на US$100 млн с PT Merdeka Copper Gold Tbk, которая косвенно владеет 50,04% акций MBMA",
     "src": "раскрытие на idx.co.id",
@@ -731,34 +761,5 @@
       "SSMS"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261030203705-65453-0/FinancialStatement-2026-III-SSMS.pdf"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "LSIP: III кв. +60% г/г от плантаций, деньги 8,52 трлн (88% капитализации) без долга, выкуп до Rp750 млрд; EV/EBITDA 0,4",
-    "src": "Cap Laoban",
-    "tickers": [
-      "LSIP",
-      "SIMP"
-    ],
-    "url": "/lsip/"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "SIMP: III кв. +78% г/г, но это LSIP с долгом — EV/EBITDA 1,9 против 0,4, штраф 2,49 трлн на эскроу",
-    "src": "Cap Laoban",
-    "tickers": [
-      "SIMP",
-      "LSIP"
-    ],
-    "url": "/simp/"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "BMRI: Bank Mandiri опубликовал исправленное раскрытие об условной продаже IFG Life оставшихся 200 000 акций Inhealth, составляющих 20% капитала, за Rp570 млрд; после завершения IFG Life будет владеть 100% Inhealth",
-    "src": "раскрытие на idx.co.id",
-    "tickers": [
-      "BMRI"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/5293c1c7af_9330a5f63a.pdf"
   }
 ]

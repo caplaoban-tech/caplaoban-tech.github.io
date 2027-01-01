@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-31",
+    "title": "TLKM: Дочерние компании Telkom подписали акт о присоединении Telkominfra к Telkom Akses",
+    "src": "раскрытие на idx.co.id",
+    "check": "пересказ, документ прочитан целиком",
+    "tickers": [
+      "TLKM"
+    ],
+    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TLKM_E019_2a86cfcc-045a-4aa1-98c0-966cab4441d6-20261231211304.pdf"
+  },
+  {
+    "date": "2026-12-31",
     "title": "WINS: Wintermar Offshore Marine учредила PT Digitech Innovation Systems с прямой долей 99%",
     "src": "раскрытие на idx.co.id",
     "check": "пересказ, документ прочитан целиком",
@@ -751,15 +761,5 @@
       "HRUM"
     ],
     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261030180628-64782-0/FinancialStatement-2026-III-HRUM.pdf"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "SSMS (сосед LSIP) — III кв. 2026: прибыль акционерам Rp0,68 трлн (+120% к III кв. 2025); за 9М: Rp1,59 трлн (+58% к 9М 2025); денежный поток от операций за 9М: −Rp2,44 трлн",
-    "src": "отчёт на idx.co.id",
-    "tickers": [
-      "LSIP",
-      "SSMS"
-    ],
-    "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202610/20261030203705-65453-0/FinancialStatement-2026-III-SSMS.pdf"
   }
 ]
